@@ -3,5199 +3,5199 @@
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9a78ddaa-51e0-48e3-9b1a-d5926a4d895f",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
+    "evaluation_measure_id": "344ec4ce-5779-407a-8740-91d8364c5975",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
     "experiment_name": "Research Question 1",
     "name": "npv",
-    "value": 0.9900,
+    "value": 0.5061,
     "dataType": "float",
     "round": 1,
-    "timestamp": "2025-11-14T22:57:07.381Z"
+    "timestamp": "2026-09-24T18:10:47.534Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ea030358-b94e-4a6c-b6ee-21b623443417",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
+    "evaluation_measure_id": "84ed1e7c-ea18-437d-bbe7-a8df9d063d89",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
     "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.4992,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-24T18:25:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5d5e32e1-2319-4599-9f9e-99015f7a3b12",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.4951,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-24T18:40:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c7ff29fa-976b-4cda-8bf5-357f515ef827",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.4835,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-24T18:55:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "68bc60d5-7c93-44a9-a335-80021d6c3b8d",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5005,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-24T19:10:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c7f4f730-cda2-4061-9579-211b15fcf8a9",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5224,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-24T19:25:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9a0ceab3-993a-4000-829e-b9ebb7c2c147",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5228,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-24T19:40:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8c207386-59c5-48bd-b24a-a3e65540c1a9",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5358,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-24T19:55:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cb430272-5816-4c5e-b51e-80804832cc36",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5463,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-24T20:10:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a3486df3-cc09-48a7-8536-92d41e040f2b",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5911,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-24T20:25:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c1ce6d72-c1e5-4fea-aa7f-e4f0df62418e",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.5888,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-24T20:40:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3a52ce00-b937-4d79-9091-2cc8f7fe470f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6172,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-24T20:55:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4f6b0ca5-dbf3-4d44-8bb3-9bfc1014a1bc",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6488,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-24T21:10:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2309f845-a679-48d5-ae6e-cb56f412a075",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6264,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-24T21:25:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "dcc1c739-72b7-442d-91f0-12b0b55b6027",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6153,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-24T21:40:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0c8a9403-0372-4526-8b6f-7c98b125020f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6535,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-24T21:55:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3709411c-8c9d-4bdb-b615-ac3ea000e2df",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6593,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-24T22:10:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "20d85581-19ef-423f-a0aa-9c88e9ac1d79",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6600,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-24T22:25:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "da0620b9-8095-4f5f-a652-82bffc485cba",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.6876,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-24T22:40:47.534Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0765fdd4-7ece-4f54-8ee1-aef732749586",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "npv",
+    "value": 0.7097,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-24T22:55:47.534Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "eb8cdba3-7b54-4753-8cda-1ac83da59db8",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.6753,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-10-06T16:20:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "28c85cb9-97d7-4107-889f-d1f96d1f249f",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.7083,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-10-06T16:35:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "33a46c48-65a7-4b26-8997-d7b47edd1fcf",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.7311,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-10-06T16:50:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7eab63e6-1988-4fa9-8c5b-7f0937eb4e66",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.7481,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-10-06T17:05:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "71a7e6cf-843e-45f8-b74e-09378e54b16c",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.7623,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-10-06T17:20:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "da5a127c-edc8-43f6-b6c3-f10b7b377eb0",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.7963,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-10-06T17:35:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "01f65b1e-9926-471b-8d44-d71620e8840c",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8102,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-10-06T17:50:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3d458306-8722-48e2-84aa-ea0adab33b89",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8257,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-10-06T18:05:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "08aeaf40-3ad2-4b25-be75-70bcb82e6417",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8336,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-10-06T18:20:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a5e00513-a446-4be7-affc-540a52d6f709",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8391,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-10-06T18:35:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "264c3fcd-6cc5-41b8-aa23-951b4aad84ee",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8706,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-10-06T18:50:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4d240d88-aa05-4d45-b1f8-62026707f2a7",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8833,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-10-06T19:05:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "023a6232-a10a-4636-b696-c3e4b060eb05",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8858,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-10-06T19:20:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ed584450-d92c-4baa-9fe6-7058724a6cd2",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8866,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-10-06T19:35:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5a353284-98b3-47a1-8ec6-6b57f423225d",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8852,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-10-06T19:50:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2e8fd828-a85f-406d-b19f-4906df1a4fcb",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8854,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-10-06T20:05:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "12f893e5-e0d3-49a3-9944-b4ad90cb7a62",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8982,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-10-06T20:20:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ce82e3d1-2d3d-4f77-87b7-d3dfabbfe848",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.8921,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-10-06T20:35:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "daebc596-afc8-4b5e-80b0-b61732d6a711",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.9384,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-10-06T20:50:29.737Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "161e2ba6-76d5-48d5-b44f-0dd58e526d9c",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "npv",
+    "value": 0.9638,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-10-06T21:05:29.737Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fcfa5bfc-4e39-49fe-bcd8-8195b5e5cd05",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "npv",
+    "value": 0.9739,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-11-29T18:24:23.818Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "38dda15e-2669-4f66-a003-25eacc96eb9b",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 2,
-    "timestamp": "2025-11-14T23:12:07.381Z"
+    "timestamp": "2026-11-29T18:39:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a74f0a28-86f3-43d5-a564-e932edb31145",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "e8c459af-5dbb-40b3-a7c2-6fa153cffaad",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 3,
-    "timestamp": "2025-11-14T23:27:07.381Z"
+    "timestamp": "2026-11-29T18:54:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "61e6d219-5e13-49eb-b7cf-37aba65f71ad",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "b257d7ce-8359-4b1e-ba0d-021792be8960",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 4,
-    "timestamp": "2025-11-14T23:42:07.381Z"
+    "timestamp": "2026-11-29T19:09:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "716205b3-11c4-41c8-846f-7bfc8fe113d7",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "fcca9eb3-20f9-46a7-9631-628c9075285d",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 5,
-    "timestamp": "2025-11-14T23:57:07.381Z"
+    "timestamp": "2026-11-29T19:24:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b42a15ae-b52b-4e48-82b6-289aff711fb6",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "75331b86-7850-4532-919e-38f4a589adfe",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 6,
-    "timestamp": "2025-11-15T00:12:07.381Z"
+    "timestamp": "2026-11-29T19:39:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8dd583af-c3ff-4f97-a2ec-a7063f0d39cc",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "be511a99-7f3b-4b94-9ade-1039a7cd0a16",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 7,
-    "timestamp": "2025-11-15T00:27:07.381Z"
+    "timestamp": "2026-11-29T19:54:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "92627872-791d-4f96-bf1b-db42eca8a3d3",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "f8f1930f-b04f-424e-b5a8-175163859214",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 8,
-    "timestamp": "2025-11-15T00:42:07.381Z"
+    "timestamp": "2026-11-29T20:09:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fc277fa1-6dee-4bfb-b6ed-98d528dcc21a",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "07c7d38b-c129-484e-945b-caafd4ced679",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 9,
-    "timestamp": "2025-11-15T00:57:07.381Z"
+    "timestamp": "2026-11-29T20:24:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c678cac2-749c-4701-87bb-1fb520a8b37d",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "4bb25a50-f9cc-4afb-8f7d-baee66e88bca",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9830,
+    "value": 0.9789,
     "dataType": "float",
     "round": 10,
-    "timestamp": "2025-11-15T01:12:07.381Z"
+    "timestamp": "2026-11-29T20:39:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "50adcce5-4d70-47f6-843f-d47c714f775b",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "8d0737af-e46d-47b3-8d9c-8f2f365de9c0",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "npv",
+    "value": 0.9576,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-11-29T20:54:23.818Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cc5e7a42-8722-4d4c-a5eb-764e3868b92a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "npv",
+    "value": 0.9418,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-11-29T21:09:23.818Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8ef39bcf-b4f9-4b8f-80a7-499b5e24b499",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "npv",
+    "value": 0.9415,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-11-29T21:24:23.818Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fb960dce-43eb-49de-a7ff-dc777de9f397",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9777,
     "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-15T01:27:07.381Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bd208546-2a46-4f37-980c-3f291f166128",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-15T01:42:07.381Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a4ebb17b-c062-4533-b8e8-163caf8eb7d8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-15T01:57:07.381Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dbb0e935-2d7b-4a4f-b5f6-3a23a1847b97",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
     "round": 14,
-    "timestamp": "2025-11-15T02:12:07.381Z"
+    "timestamp": "2026-11-29T21:39:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c1e325f7-eeb5-405a-adda-d57b3cb704de",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "58d86b82-5a42-4d11-9c61-6c68ab1596a0",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9900,
+    "value": 0.9811,
     "dataType": "float",
     "round": 15,
-    "timestamp": "2025-11-15T02:27:07.381Z"
+    "timestamp": "2026-11-29T21:54:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f6707a29-7230-4fb7-b617-caa79b3c695d",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "5e5204d8-6ebd-4f35-a9ab-98c4dd359492",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
     "value": 0.9900,
     "dataType": "float",
     "round": 16,
-    "timestamp": "2025-11-15T02:42:07.381Z"
+    "timestamp": "2026-11-29T22:09:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9a2697d3-804c-47d8-afb2-c358a7350ff2",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "df725fa6-ee4f-4eb4-9016-ab4abca5f3a9",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9736,
+    "value": 0.9717,
     "dataType": "float",
     "round": 17,
-    "timestamp": "2025-11-15T02:57:07.381Z"
+    "timestamp": "2026-11-29T22:24:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "41c212ce-b650-4a54-99c4-89ba145952c5",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "58d0fc6e-711d-40dc-984b-b6a81b11f5cc",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9900,
+    "value": 0.9596,
     "dataType": "float",
     "round": 18,
-    "timestamp": "2025-11-15T03:12:07.381Z"
+    "timestamp": "2026-11-29T22:39:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4d9ffc0b-024d-48ee-bef5-778feab6cac2",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "02c6777b-29d2-4d65-b627-fcc490aee82c",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9900,
+    "value": 0.9459,
     "dataType": "float",
     "round": 19,
-    "timestamp": "2025-11-15T03:27:07.381Z"
+    "timestamp": "2026-11-29T22:54:23.818Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9fd968d4-6a72-43a4-883d-c90eb5999a25",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
+    "evaluation_measure_id": "d10abdcb-788f-48e8-a0c5-36db8317c755",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
     "name": "npv",
-    "value": 0.9900,
+    "value": 0.9378,
     "dataType": "float",
     "round": 20,
-    "timestamp": "2025-11-15T03:42:07.381Z"
-}'
+    "timestamp": "2026-11-29T23:09:23.818Z"
+}' 
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "747eefa4-5ce2-4f1d-8fde-ebf13d4c71f4",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "77b9d243-d308-46fb-a1c6-e5596bfa4f3b",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.6626,
+    "value": 0.4933,
     "dataType": "float",
     "round": 1,
-    "timestamp": "2025-11-20T02:52:52.019Z"
+    "timestamp": "2026-09-27T01:30:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e762d6ce-cd9f-49ae-bfca-d145782da5ae",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "eb9c3f4d-82ed-4f2a-8782-f1688dad8b5e",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.6834,
+    "value": 0.4909,
     "dataType": "float",
     "round": 2,
-    "timestamp": "2025-11-20T03:07:52.019Z"
+    "timestamp": "2026-09-27T01:45:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f559c7ae-f908-4ffd-967d-a59f61436a0e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "b8cb10a6-0a84-4959-aa4b-b9d1f6b63743",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.6964,
+    "value": 0.4968,
     "dataType": "float",
     "round": 3,
-    "timestamp": "2025-11-20T03:22:52.019Z"
+    "timestamp": "2026-09-27T02:00:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7dec5daf-ff70-4e25-944e-2b2bc8677b15",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "2849ca32-0d1f-4a21-aaed-730055f13809",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.7038,
+    "value": 0.5094,
     "dataType": "float",
     "round": 4,
-    "timestamp": "2025-11-20T03:37:52.019Z"
+    "timestamp": "2026-09-27T02:15:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7fd44062-212a-46f3-813e-daaf168b82ed",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "c72110b6-e201-4caf-ada6-4ab8ef087c44",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.7311,
+    "value": 0.5390,
     "dataType": "float",
     "round": 5,
-    "timestamp": "2025-11-20T03:52:52.019Z"
+    "timestamp": "2026-09-27T02:30:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e09cdf00-d9d7-41d1-8859-08ece2a1bb9e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "05b51770-10f6-4374-b96d-306805904d3e",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.7528,
+    "value": 0.5530,
     "dataType": "float",
     "round": 6,
-    "timestamp": "2025-11-20T04:07:52.019Z"
+    "timestamp": "2026-09-27T02:45:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bd34161e-d793-4288-a053-b2fdbc92bd34",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "3a95a7dc-a720-4383-8524-f4efe47696d0",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.7939,
+    "value": 0.6010,
     "dataType": "float",
     "round": 7,
-    "timestamp": "2025-11-20T04:22:52.019Z"
+    "timestamp": "2026-09-27T03:00:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "25679478-88b9-4429-8ff6-c272e90c37b7",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "a2405234-b90e-4579-b22d-50e7372c63db",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.7862,
+    "value": 0.6222,
     "dataType": "float",
     "round": 8,
-    "timestamp": "2025-11-20T04:37:52.019Z"
+    "timestamp": "2026-09-27T03:15:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "72f3b638-5cc8-4549-852e-eaf48390fb23",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "ce4b2544-4f0d-4535-a0dc-4645de468e4a",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8279,
+    "value": 0.6315,
     "dataType": "float",
     "round": 9,
-    "timestamp": "2025-11-20T04:52:52.019Z"
+    "timestamp": "2026-09-27T03:30:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3394f16f-0ba0-40fa-ac1f-d0bb7f98f85c",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "ab24221b-ff27-4403-afe9-b08784ade833",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8103,
+    "value": 0.6547,
     "dataType": "float",
     "round": 10,
-    "timestamp": "2025-11-20T05:07:52.019Z"
+    "timestamp": "2026-09-27T03:45:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2b181bed-b260-4368-88bb-0308da9fc267",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "093b7e0c-1904-4c33-a180-93e4ca9099dd",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8169,
+    "value": 0.6558,
     "dataType": "float",
     "round": 11,
-    "timestamp": "2025-11-20T05:22:52.019Z"
+    "timestamp": "2026-09-27T04:00:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3657f455-04b6-4e6b-aec8-2a0b77981376",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "0fe9917f-f995-4c80-93f7-f387eae46ffc",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8058,
+    "value": 0.6607,
     "dataType": "float",
     "round": 12,
-    "timestamp": "2025-11-20T05:37:52.019Z"
+    "timestamp": "2026-09-27T04:15:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c75012ad-1eb8-4f90-a6ca-8f5375d76b9e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "298a0ba4-ea3b-422b-8102-52217a39e049",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8316,
+    "value": 0.6796,
     "dataType": "float",
     "round": 13,
-    "timestamp": "2025-11-20T05:52:52.019Z"
+    "timestamp": "2026-09-27T04:30:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "81fac1e4-2349-4828-828f-7114a8436212",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "193ed56c-b2ce-4209-adb4-01b04f398173",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8554,
+    "value": 0.6854,
     "dataType": "float",
     "round": 14,
-    "timestamp": "2025-11-20T06:07:52.019Z"
+    "timestamp": "2026-09-27T04:45:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9ca798eb-8ff9-4d0a-98be-b40dddaeca41",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "4010b493-8c00-4ee6-814a-6b053e1ee1a6",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.8953,
+    "value": 0.7091,
     "dataType": "float",
     "round": 15,
-    "timestamp": "2025-11-20T06:22:52.019Z"
+    "timestamp": "2026-09-27T05:00:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6cb6347a-c2e7-4d61-b526-5754a4c2b423",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "806f0bc3-269f-443d-a716-4918032f5e16",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.9071,
+    "value": 0.7381,
     "dataType": "float",
     "round": 16,
-    "timestamp": "2025-11-20T06:37:52.019Z"
+    "timestamp": "2026-09-27T05:15:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "21e1239e-1bbd-4ea5-bb06-70583df2c82d",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "c4f08d97-3e7b-422b-82a7-b9452a1d7ac3",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.9528,
+    "value": 0.7421,
     "dataType": "float",
     "round": 17,
-    "timestamp": "2025-11-20T06:52:52.019Z"
+    "timestamp": "2026-09-27T05:30:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6e97ac2a-b000-432d-8c2f-833eb1f7488e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "84422401-f88b-4a77-9ac5-69365bf2fa43",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.9536,
+    "value": 0.7480,
     "dataType": "float",
     "round": 18,
-    "timestamp": "2025-11-20T07:07:52.019Z"
+    "timestamp": "2026-09-27T05:45:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ae61c1ee-119d-4dbf-b162-4ff5dc4f5a54",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "d77df5f3-5de6-4393-be65-fb1df7496905",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.9678,
+    "value": 0.7695,
     "dataType": "float",
     "round": 19,
-    "timestamp": "2025-11-20T07:22:52.019Z"
+    "timestamp": "2026-09-27T06:00:53.492Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8dd435de-60ea-432a-b2ba-36829d679f90",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
+    "evaluation_measure_id": "feadd3e5-2b8a-4226-9e37-2a09c63f1442",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
     "name": "npv",
-    "value": 0.9771,
+    "value": 0.7687,
     "dataType": "float",
     "round": 20,
-    "timestamp": "2025-11-20T07:37:52.019Z"
-}'
+    "timestamp": "2026-09-27T06:15:53.492Z"
+}' 
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fc50d2bf-f1c0-48a1-9071-f65424932225",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "e068d6f9-4551-41ed-af05-2d9c4f269762",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.6971,
+    "value": 0.7296,
     "dataType": "float",
     "round": 1,
-    "timestamp": "2025-11-12T12:17:42.977Z"
+    "timestamp": "2026-10-11T08:11:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "da6bab4a-638b-4f29-9298-e4c98d57dbd6",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "74a86e57-ce58-40e8-8a43-eee5fea8da2c",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.6906,
+    "value": 0.7208,
     "dataType": "float",
     "round": 2,
-    "timestamp": "2025-11-12T12:32:42.977Z"
+    "timestamp": "2026-10-11T08:26:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f5194240-9749-4f8d-a65c-dada6ce59c31",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "15014c86-5b23-4a61-84a4-d200ee006794",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.6728,
+    "value": 0.7090,
     "dataType": "float",
     "round": 3,
-    "timestamp": "2025-11-12T12:47:42.977Z"
+    "timestamp": "2026-10-11T08:41:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1268921b-8e8a-4334-b5c5-a19533f395f1",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "bea83379-b07e-4573-8a19-2a10d24def97",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.6815,
+    "value": 0.7424,
     "dataType": "float",
     "round": 4,
-    "timestamp": "2025-11-12T13:02:42.977Z"
+    "timestamp": "2026-10-11T08:56:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6ddbd93d-d9f5-4147-80b2-0ef570639359",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "66af0dcc-e5a0-4065-93f6-6930d39c6210",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.7017,
+    "value": 0.7453,
     "dataType": "float",
     "round": 5,
-    "timestamp": "2025-11-12T13:17:42.977Z"
+    "timestamp": "2026-10-11T09:11:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ac7263a6-3554-4a94-bb29-3945afaf4193",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "33785921-db46-45cb-b3a5-0fe27a3fb025",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.7397,
+    "value": 0.7413,
     "dataType": "float",
     "round": 6,
-    "timestamp": "2025-11-12T13:32:42.977Z"
+    "timestamp": "2026-10-11T09:26:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8ac4f0ee-c632-4b20-9592-ca098c07dcc0",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "b24b8a28-0411-44f8-a430-b462ae017e37",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.7442,
+    "value": 0.7569,
     "dataType": "float",
     "round": 7,
-    "timestamp": "2025-11-12T13:47:42.977Z"
+    "timestamp": "2026-10-11T09:41:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "22ab32ad-a409-4f77-83c8-3d41f1df43a0",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "22c353c0-b60e-44c3-8cfb-a8a15137c05e",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.7683,
+    "value": 0.7759,
     "dataType": "float",
     "round": 8,
-    "timestamp": "2025-11-12T14:02:42.977Z"
+    "timestamp": "2026-10-11T09:56:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "88d665d7-e019-4602-a666-ad60eafae635",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "481f5b64-717b-44fb-a831-3d690d78e862",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "npv",
+    "value": 0.7866,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-10-11T10:11:55.211Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "19449854-dbfc-4c5e-8ce4-7d063c7fb3c9",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "npv",
+    "value": 0.8206,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-10-11T10:26:55.211Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7f008b56-1e25-493b-9dbe-08bee35522ea",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
     "value": 0.8016,
     "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-12T14:17:42.977Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "89b8d3cb-3eb7-421b-b64a-b737f9fb8a01",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "npv",
-    "value": 0.8333,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-12T14:32:42.977Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "628ce90b-d516-43a3-a1c5-f2d9d468294e",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "npv",
-    "value": 0.8511,
-    "dataType": "float",
     "round": 11,
-    "timestamp": "2025-11-12T14:47:42.977Z"
+    "timestamp": "2026-10-11T10:41:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6a51cc40-4167-4efb-b04b-3db5d8170a51",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "39491dc4-6fb0-494a-aebf-5f8fb8b397a1",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.8394,
+    "value": 0.8277,
     "dataType": "float",
     "round": 12,
-    "timestamp": "2025-11-12T15:02:42.977Z"
+    "timestamp": "2026-10-11T10:56:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "06b86746-b21e-423f-bfc1-6c74f72a0354",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "730d6a6c-56bd-42ae-9741-40460de805bb",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.8703,
+    "value": 0.8311,
     "dataType": "float",
     "round": 13,
-    "timestamp": "2025-11-12T15:17:42.977Z"
+    "timestamp": "2026-10-11T11:11:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7c13c34f-88fb-4d23-b4b5-6349335411d2",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "4944b394-5972-46be-acc4-60f9a744878a",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.8822,
+    "value": 0.8819,
     "dataType": "float",
     "round": 14,
-    "timestamp": "2025-11-12T15:32:42.977Z"
+    "timestamp": "2026-10-11T11:26:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5d60c0a9-c9ba-4fba-aaf2-2058d88ce9bb",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "1a4aa98b-0b92-414b-a726-22a3a0c25a0c",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.8755,
+    "value": 0.8787,
     "dataType": "float",
     "round": 15,
-    "timestamp": "2025-11-12T15:47:42.977Z"
+    "timestamp": "2026-10-11T11:41:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8d719b6e-811f-4717-949b-e2b584b3f147",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "a9d01354-8d88-4ecb-9396-3d1c125959b9",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.9146,
+    "value": 0.9041,
     "dataType": "float",
     "round": 16,
-    "timestamp": "2025-11-12T16:02:42.977Z"
+    "timestamp": "2026-10-11T11:56:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bac7d727-7128-47a8-af9e-7094901eb50f",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "3e541b56-2217-4cf4-b65d-bfa3a04e918a",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.9205,
+    "value": 0.8776,
     "dataType": "float",
     "round": 17,
-    "timestamp": "2025-11-12T16:17:42.977Z"
+    "timestamp": "2026-10-11T12:11:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "0243bfcc-8c9d-46a6-8434-f1d5137ab6fa",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "8c11b3ef-b31d-4202-b7d3-6bed7459fbda",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.9169,
+    "value": 0.9137,
     "dataType": "float",
     "round": 18,
-    "timestamp": "2025-11-12T16:32:42.977Z"
+    "timestamp": "2026-10-11T12:26:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ecb3d633-3ce5-475a-bfb3-41a7ef850495",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "f8aaeabf-98b8-403c-aa7e-a9594e77ff8e",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.9037,
+    "value": 0.9411,
     "dataType": "float",
     "round": 19,
-    "timestamp": "2025-11-12T16:47:42.977Z"
+    "timestamp": "2026-10-11T12:41:55.211Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8674a659-d6ac-43e4-8d1f-e5a390d531af",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
+    "evaluation_measure_id": "6cdf6465-c118-40fd-9fda-b53b86124e46",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
     "name": "npv",
-    "value": 0.9096,
+    "value": 0.9360,
     "dataType": "float",
     "round": 20,
-    "timestamp": "2025-11-12T17:02:42.977Z"
-}'
+    "timestamp": "2026-10-11T12:56:55.211Z"
+}' 
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3d172448-efda-44ab-89f8-734d848b2f98",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.7229,
+    "evaluation_measure_id": "9635881d-564b-4f3a-aaf2-15e9710279d1",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6387,
     "dataType": "float",
     "round": 1,
-    "timestamp": "2025-11-27T10:18:07.379Z"
+    "timestamp": "2026-10-20T18:25:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5f2a92f5-9926-4edb-8190-b4b5fd153d4e",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.7193,
+    "evaluation_measure_id": "5f03fcb5-7e28-4246-9991-d8f2bc7ee6b4",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6315,
     "dataType": "float",
     "round": 2,
-    "timestamp": "2025-11-27T10:33:07.379Z"
+    "timestamp": "2026-10-20T18:40:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "83b1cda8-031f-494c-b420-ff599f39b9c7",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.7273,
+    "evaluation_measure_id": "8426c978-ac03-4338-b12b-047017ceffed",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6299,
     "dataType": "float",
     "round": 3,
-    "timestamp": "2025-11-27T10:48:07.379Z"
+    "timestamp": "2026-10-20T18:55:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3a725056-74fb-4b33-a616-94d1acd2b96a",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.7356,
+    "evaluation_measure_id": "69f40d5f-0495-4daa-a141-c4a67ba2a485",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6234,
     "dataType": "float",
     "round": 4,
-    "timestamp": "2025-11-27T11:03:07.379Z"
+    "timestamp": "2026-10-20T19:10:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6eeb76d1-65a1-4448-9d92-a39b5fdbd7c1",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.7783,
+    "evaluation_measure_id": "5a0495e9-cdb6-48fd-a189-6f19cb621250",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6163,
     "dataType": "float",
     "round": 5,
-    "timestamp": "2025-11-27T11:18:07.379Z"
+    "timestamp": "2026-10-20T19:25:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3c1be935-d929-4e04-871d-fbeb82b3964d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8112,
+    "evaluation_measure_id": "9750e039-0782-4a5e-b27a-0fb15804777f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6288,
     "dataType": "float",
     "round": 6,
-    "timestamp": "2025-11-27T11:33:07.379Z"
+    "timestamp": "2026-10-20T19:40:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1a711638-bcf9-4709-8bbc-dfdc705afad3",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8412,
+    "evaluation_measure_id": "bd7caed9-f513-4fbb-bdd1-2ec793cb88e9",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6305,
     "dataType": "float",
     "round": 7,
-    "timestamp": "2025-11-27T11:48:07.379Z"
+    "timestamp": "2026-10-20T19:55:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1670eb44-4b1d-4b1a-8657-22826d51ff36",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8503,
+    "evaluation_measure_id": "357a2d76-fde2-4f64-9efe-3fab98c649c8",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6539,
     "dataType": "float",
     "round": 8,
-    "timestamp": "2025-11-27T12:03:07.379Z"
+    "timestamp": "2026-10-20T20:10:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "00dede73-12dc-4cb5-9680-f77742cdcfc9",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8235,
+    "evaluation_measure_id": "d2a8d7fc-06c5-4c72-b52c-67e28a30bd58",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6666,
     "dataType": "float",
     "round": 9,
-    "timestamp": "2025-11-27T12:18:07.379Z"
+    "timestamp": "2026-10-20T20:25:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8ec2a7c6-d825-4772-9086-052406166cd7",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8182,
+    "evaluation_measure_id": "b0b89b50-8717-42ea-8954-2c64c257264b",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6522,
     "dataType": "float",
     "round": 10,
-    "timestamp": "2025-11-27T12:33:07.379Z"
+    "timestamp": "2026-10-20T20:40:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "870d4f55-3418-42b6-8f1d-cbb42b73ec44",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8705,
+    "evaluation_measure_id": "df551962-7691-4bd3-80dd-58e0be967497",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6656,
     "dataType": "float",
     "round": 11,
-    "timestamp": "2025-11-27T12:48:07.379Z"
+    "timestamp": "2026-10-20T20:55:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5d488ade-7655-41af-9f4f-e856e034e1b3",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.8933,
+    "evaluation_measure_id": "6d2ff431-520d-4c50-a38c-aa125cf678e7",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.6859,
     "dataType": "float",
     "round": 12,
-    "timestamp": "2025-11-27T13:03:07.379Z"
+    "timestamp": "2026-10-20T21:10:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4acd8a69-9b4b-4bea-b0ce-27e2e7379c20",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9185,
+    "evaluation_measure_id": "4687ad61-1ed3-4fde-9f3f-f8a07d62db6f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.7175,
     "dataType": "float",
     "round": 13,
-    "timestamp": "2025-11-27T13:18:07.379Z"
+    "timestamp": "2026-10-20T21:25:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "96c570a9-5f95-475a-8260-dc8c86b082cf",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9081,
+    "evaluation_measure_id": "c51f5ed4-bd13-4813-9468-6115551e49ae",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.7614,
     "dataType": "float",
     "round": 14,
-    "timestamp": "2025-11-27T13:33:07.379Z"
+    "timestamp": "2026-10-20T21:40:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "0abd8f4c-cddd-4415-9a3c-4bcdb61ae955",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9313,
+    "evaluation_measure_id": "ca770617-dddf-454f-9e74-9ef2d549020f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.7848,
     "dataType": "float",
     "round": 15,
-    "timestamp": "2025-11-27T13:48:07.379Z"
+    "timestamp": "2026-10-20T21:55:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ea0655cb-4838-4732-b191-3c020eee2061",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9387,
+    "evaluation_measure_id": "b0eb9f03-e773-4dcc-83f1-6ce515c326bd",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.8034,
     "dataType": "float",
     "round": 16,
-    "timestamp": "2025-11-27T14:03:07.379Z"
+    "timestamp": "2026-10-20T22:10:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "84679a67-15d3-49b9-8517-3913e635ccf3",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9644,
+    "evaluation_measure_id": "f0e3f2c3-cdb6-4d96-851a-ad3d0de49902",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.8415,
     "dataType": "float",
     "round": 17,
-    "timestamp": "2025-11-27T14:18:07.379Z"
+    "timestamp": "2026-10-20T22:25:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f41d018d-6e9b-4225-81e8-5576cb164f26",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9841,
+    "evaluation_measure_id": "83a15971-be5c-4bff-b0cf-6f80a20cb909",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.8844,
     "dataType": "float",
     "round": 18,
-    "timestamp": "2025-11-27T14:33:07.379Z"
+    "timestamp": "2026-10-20T22:40:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "503799c2-6aa2-48f1-bf9d-47fb016c0ea0",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-27T14:48:07.379Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "88ea656a-3f94-4574-b2a4-fb844b345a04",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-11-27T15:03:07.379Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f4cc3240-6cb0-4ab8-9ce7-e25eb36f70df",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9221,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2026-01-13T03:27:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b1c6023a-352f-4639-b98f-35c4dece181c",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9146,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2026-01-13T03:42:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "86338068-2329-404d-89ab-76998cad2a28",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9170,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2026-01-13T03:57:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ab0944a1-6154-4926-8c4c-c24a1384be79",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.8924,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2026-01-13T04:12:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c45f82f3-0881-4bd7-a492-6ec4791416e2",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9157,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2026-01-13T04:27:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "50941226-ba0e-4e88-929f-541d314f33f5",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9363,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2026-01-13T04:42:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9537308c-ae50-4702-ad9f-6fefe8124d71",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9516,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2026-01-13T04:57:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b45ecfd3-3319-4e9a-bf65-7e94b08a7201",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9609,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2026-01-13T05:12:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3d4f8d79-09ea-42d6-8577-deaac5f8cda2",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9864,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2026-01-13T05:27:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a0cb50e7-e65f-4052-a3c6-84baf4e19fb8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2026-01-13T05:42:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7453f655-cc6f-4900-b3b3-9febba4bf715",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2026-01-13T05:57:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b4c672e4-8bbe-491b-846e-e0822bad2099",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9657,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2026-01-13T06:12:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9ab3e1a1-d8fd-448e-814c-3f1aae471728",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9663,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2026-01-13T06:27:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1aaa2c41-f008-473d-a75a-fdb3ec03431c",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9676,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2026-01-13T06:42:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9ace7970-375d-4e54-9ae9-8c5fe40ad1b8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2026-01-13T06:57:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bea37fa8-f621-4b57-8fae-4be164a3917d",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2026-01-13T07:12:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ec3f9736-36de-4d62-9a01-685cc050ff62",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2026-01-13T07:27:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5abbe2c2-4f09-4853-9488-b73c6b6fd8e3",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2026-01-13T07:42:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8afb15e9-b896-4e82-8870-228fe9c8abd0",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2026-01-13T07:57:24.091Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d2a96cbf-e81a-4794-9ad1-e8bf357eae0d",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "npv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2026-01-13T08:12:24.091Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8aa43a68-ae62-40fa-8734-251288a84925",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
+    "evaluation_measure_id": "fab77c0a-150e-42a7-8faf-572f7138c555",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
     "experiment_name": "Research Question 1",
     "name": "ppv",
-    "value": 0.5156,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-17T13:47:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "49b2e023-79a7-45fd-a4a7-dbe83356a153",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5291,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-17T14:02:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cf3d916b-32c6-414f-aa74-c9c813a20337",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5115,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-17T14:17:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e4ac43b5-3771-4af4-ad06-d92e8af4a5aa",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5150,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-17T14:32:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d1f4f514-e43f-44bc-b05f-e6428e77ecf2",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5300,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-17T14:47:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a8726c3d-4bf2-47db-9e3f-b218a345e468",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5776,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-17T15:02:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b44373bd-c01a-43a6-8bbb-048f454a6262",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.5887,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-17T15:17:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f8a34d83-ebda-4eef-81df-bf18a3629976",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6357,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-17T15:32:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cc25e6b6-7857-47fc-ae6a-286d8ecd4a1a",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6297,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-17T15:47:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4ac8f403-c573-42a3-870a-b14685233bb8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6333,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-17T16:02:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "72c8799b-fc1f-449c-926d-95a18fd07900",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6276,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-17T16:17:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a06369d3-5512-4366-adc2-f9c69e95f739",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6668,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-17T16:32:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c2acc1b5-ab32-4916-99a2-da282ba08461",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6847,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-17T16:47:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6029b982-e765-4569-9d63-e94225e92f78",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6929,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-17T17:02:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dfbbe11c-6713-42a1-b639-832571aa62e8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.6902,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-17T17:17:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "744e557f-7691-4cb0-adf3-0b13793223f8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.7016,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-17T17:32:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e18be3ca-edfb-4ced-8d67-ab748f5bada6",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.7497,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-17T17:47:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "895e5ae2-97b5-48c0-865e-801b1f5d5fc9",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.7771,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-17T18:02:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1b9ddff6-58c8-495e-94e1-5108aa2ecc93",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.7954,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-17T18:17:47.255Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b8bc2f0a-597a-41db-bf8e-9f789bfbecae",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "ppv",
-    "value": 0.8025,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-11-17T18:32:47.255Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7173a2de-23ae-4ddc-bf12-4731042c4099",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9880,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-12-05T11:14:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ec71b6fa-3824-4072-9161-28e2383d5eaa",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-12-05T11:29:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b36f1384-7131-4ca2-8af8-7f39f4d35c4d",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-12-05T11:44:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "0ad5bd93-4576-4ca6-a44b-ae9487dc403d",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9696,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-12-05T11:59:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a8d9f58c-2804-42e3-a598-4628f4539f56",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9593,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-12-05T12:14:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d8dfa0a1-ac12-4ca4-9d7f-52a9024c26e3",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9869,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-12-05T12:29:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d43b3266-a8e7-4715-b059-9adc454cca67",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9871,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-12-05T12:44:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d868b1cd-8cea-4460-82d3-ef16c37d5e2d",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-12-05T12:59:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "09eeb022-207c-4384-8636-3563693768c9",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-12-05T13:14:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "126d6cb2-0189-45eb-9b2c-7b797c42ced5",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-12-05T13:29:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "10e5b8dd-e682-498a-90b5-a56e5d51b7cb",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-12-05T13:44:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8e25db62-867a-436d-b017-c8489754cd47",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-12-05T13:59:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8ac454b0-812c-4aa1-8366-5ee506c3df61",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-12-05T14:14:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "86046e13-6ee5-4ca9-8312-fb1c47067871",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-12-05T14:29:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fc095963-00cc-409e-a83a-a7717c93f8cf",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9766,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-12-05T14:44:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ed65bbd3-f98a-4c05-b5db-aef316ce73c3",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-12-05T14:59:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9dfe036b-f321-4c53-9c23-3af4670afaed",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-12-05T15:14:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7aa68b07-2b6f-42c3-b4e1-4d6a24e063f9",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9717,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-12-05T15:29:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a2efec16-2273-483f-a79a-e716151224ba",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-12-05T15:44:24.089Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9342cf92-16f7-4f7d-8442-ae3e1efb32dd",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-12-05T15:59:24.089Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6b1e0646-9e27-410f-8307-ee56bf527aa3",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5141,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-10T08:57:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fdb446da-96bb-4d45-9c03-be378417471f",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5137,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-10T09:12:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "daf19d0e-b9a5-49fc-a05d-726e9fc6d30e",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5084,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-10T09:27:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9add4175-7563-4e1e-9d03-d600bf241b04",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5092,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-10T09:42:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "05877ef1-202d-429d-ba33-8d5f714a4b32",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5393,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-10T09:57:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bb655095-e8a3-4ba6-9691-7070ea0d2675",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5664,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-10T10:12:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ffbcb501-4869-4db8-ae27-3a5a6d9bd47c",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5673,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-10T10:27:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f6acee47-e92b-4979-89eb-06a13d7d1f1f",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5905,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-10T10:42:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "737c0839-148d-48d8-9fc8-8c65cbc899cd",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.5802,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-10T10:57:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a7cadd4e-0737-4e77-8e9a-f63a669f2f7b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6055,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-10T11:12:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7d20aa62-cf48-4985-9553-237534451dd8",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6229,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-10T11:27:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4f8c128e-f1f5-4788-9eb1-ec6609b5411a",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6325,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-10T11:42:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d560207a-f34d-43f9-ad61-83c4220dc18a",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6487,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-10T11:57:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dc0718c4-964f-4a8a-8759-4997519f7a0b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6290,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-10T12:12:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c37ab8d8-5dd2-4d4e-9bbf-2f6c333f6032",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6075,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-10T12:27:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "36269b8e-c2f0-4856-b877-15c5be42745d",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6264,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-10T12:42:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3734381a-cd31-48f5-8eca-4e67b1d4890d",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6505,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-10T12:57:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "88b1ef33-39a9-4e28-994f-52e6503c7b7e",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.6718,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-10T13:12:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "59fcae67-547d-4646-9905-57eb378cb4f8",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.7150,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-10T13:27:36.601Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "093e9d45-6cec-42eb-83cb-d61b1012fb42",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "ppv",
-    "value": 0.7311,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-11-10T13:42:36.601Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b94d658b-e693-4a0b-ae37-a00e7c0afbf6",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.5154,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-12-15T14:05:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f7f09b68-f4d4-4e07-8957-c03231d884a2",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.5340,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-12-15T14:20:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8ebe6a86-a6af-4a16-b9e9-a13b16384221",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.5799,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-12-15T14:35:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f2097d40-2500-4d41-a865-aeb76fae04d0",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.6219,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-12-15T14:50:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fb1b6d6e-b075-49d0-948e-bcb1d9765fdf",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.6509,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-12-15T15:05:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6c290753-daa7-4611-876f-65ac3bf2dccb",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7041,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-12-15T15:20:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9ca9ea09-1c8f-4142-bd9a-5c8d0af4bd95",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7310,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-12-15T15:35:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bca2141a-8f78-4ec2-accb-e877f7b88de1",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7416,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-12-15T15:50:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7c561eac-c516-435d-b16e-16a7b641f22d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7232,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-12-15T16:05:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "334dde10-67cc-436b-b74f-f15fb22d1b5c",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7471,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-12-15T16:20:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f43f054a-b0bc-422e-9469-15f8cccd2a4e",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7557,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-12-15T16:35:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e0f02fad-7e7d-4a64-9acd-45d01ebc4608",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7449,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-12-15T16:50:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8fa73d58-f85a-4732-8ae8-7e15b7ccdf13",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7786,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-12-15T17:05:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5b3d4121-fc5a-4263-a044-df24e07b2040",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7645,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-12-15T17:20:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a1bb9e18-57f4-420f-a145-fe6c7e79e466",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.7718,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-12-15T17:35:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b79b9df5-0394-496c-8736-b413418406df",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.8017,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-12-15T17:50:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e5213f77-9049-4b55-a366-c77b1f7dc281",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.8157,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-12-15T18:05:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9d35375a-a436-4ea7-a1f2-906d6378f3e4",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.8038,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-12-15T18:20:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b0534d62-560d-4e6f-b05c-7ae169c411eb",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.8232,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-12-15T18:35:35.449Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "815797e0-2960-4ac0-9ef4-012d9f79b902",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "ppv",
-    "value": 0.8192,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-12-15T18:50:35.449Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "631cbbbb-dd16-4053-a5b8-7fb73fd4b971",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.7361,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2026-01-07T06:16:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6ab226cb-03fe-4ac7-a3a4-8de0178ca1d2",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.7489,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2026-01-07T06:31:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f3cd1fd7-5dfe-4f2f-8a10-2bc046fe8868",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.7803,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2026-01-07T06:46:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a29bb3df-a899-412a-a717-b38f28b0bda0",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.8251,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2026-01-07T07:01:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "49f6e830-af6d-4f3e-bd11-70edfb681323",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.8632,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2026-01-07T07:16:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b6e5ec90-9120-4b3c-9b41-3212fac21d13",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.8853,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2026-01-07T07:31:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "41b0c380-d2eb-4f5b-a48c-29f0cc5bdc5c",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9090,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2026-01-07T07:46:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "58d60e62-1bc1-45fb-8f2f-701edc0b26b6",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9055,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2026-01-07T08:01:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "730a1cc4-adde-4961-8108-c1517e92c8cb",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9191,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2026-01-07T08:16:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f2891a39-35f3-4c1e-b8d4-2b95837d6acb",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9127,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2026-01-07T08:31:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a72c96ac-4b92-473e-a243-92f8aca26616",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9357,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2026-01-07T08:46:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "eea40509-1161-42ad-abb5-8fe245af11b5",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9638,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2026-01-07T09:01:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "16b0fb18-3bac-4686-bc47-a03bb6e65bec",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9661,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2026-01-07T09:16:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "aab328dc-8082-4553-8717-1c42dff56db0",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9584,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2026-01-07T09:31:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5b1f8b09-832f-4503-928c-792d29e89d1e",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9775,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2026-01-07T09:46:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "219f805f-3f2e-4045-b722-cc22f285ffbc",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9824,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2026-01-07T10:01:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ef62a0e2-fbd8-444b-b9e4-5168e55cdc43",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9736,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2026-01-07T10:16:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "aa61dd84-5d90-4e58-8848-942509def9a8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9563,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2026-01-07T10:31:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7166719d-2293-4560-a849-52cfdd858d35",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9778,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2026-01-07T10:46:30.983Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dd621785-bd0f-4843-b30e-3bbdeedf177d",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "ppv",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2026-01-07T11:01:30.983Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cad2500e-b8e9-42c0-b80b-71dbb2b14832",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9207,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-01T20:17:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b76992bc-59dc-49ed-8fbf-8a914e7692a1",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9398,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-01T20:32:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "def6a454-ab6f-47c2-9255-d6b75a2923e6",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9652,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-01T20:47:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bfedc682-50e3-488f-b43e-14fcd78c94ae",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-01T21:02:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d7dc9fbd-b49d-4da4-b977-433e83c82da8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-01T21:17:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f2c6f33e-77b2-4baa-b923-1240eae8efaf",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9857,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-01T21:32:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d691b0d7-6619-4e79-822b-6b8f407dce8b",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9850,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-01T21:47:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b3606087-b970-4708-ae18-fe21def6788c",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9883,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-01T22:02:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "99d0cf38-09e5-485d-8154-91aa9acbe734",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-01T22:17:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a6039e63-28e3-4ff4-8303-2490cde8b2f4",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-01T22:32:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2dcd64db-bd0b-4809-a7b5-70b7676dbc81",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-01T22:47:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b1f5a580-6409-4a0a-9dc2-f593f5d6b53a",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-01T23:02:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "757b80bf-99f5-4b30-b4b4-071e1e5c9564",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-01T23:17:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "56ca7933-5eb6-464b-a5e0-da5fa2db0fcf",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9847,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-01T23:32:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a7a917b6-e8f2-4655-a999-c6bb110f4efc",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-01T23:47:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6deefe7e-0994-40b1-9d44-1ebea6f6b993",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-02T00:02:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6954c476-25e3-4341-a282-d28a026973f7",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9753,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-02T00:17:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8340c8cd-2afd-4af6-9b9a-f0484be06c06",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-02T00:32:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c075649f-90ff-4917-bfaf-51d6a85a32f1",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-02T00:47:22.391Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ac22efb2-be7f-493b-aa89-c02bd4b76665",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-11-02T01:02:22.391Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "eba2e6af-2b55-41ba-8e90-7dd0c31d1e1a",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.6790,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-14T06:18:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "08dd1ab2-918c-4364-b314-cb3e9be46457",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7183,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-14T06:33:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3dd81338-f772-4409-bcbd-593e7d158a16",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7162,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-14T06:48:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "82457850-ed7a-4371-b5e8-545706af3082",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7111,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-14T07:03:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "16576d1b-63f8-4be8-8d7a-78ef340ab0a5",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7020,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-14T07:18:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9180e953-9860-4d25-bec4-0e4ec2e07de3",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7412,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-14T07:33:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "470afeaa-0cf4-4dc3-9ed7-69bd70477071",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7493,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-14T07:48:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f145c423-0e64-4124-b264-f78758f0c072",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7808,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-14T08:03:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "10abf0b6-ddd0-468a-b6d2-c689a391b877",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7586,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-14T08:18:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "857caa01-0bc0-4667-b56a-424534af751e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7963,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-14T08:33:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "227669eb-3f1b-40f1-817e-19c816a9d788",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.7921,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-14T08:48:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "415277d4-b6d0-435c-82b6-472266ed2632",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.8310,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-14T09:03:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c39aaa09-5c5f-4bd4-91b1-789880531d41",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.8412,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-14T09:18:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "149d171b-7a19-495b-a9f3-28db552806f7",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.8611,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-14T09:33:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "295d2a87-df38-422d-98dd-36cdc776ec0c",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.8692,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-14T09:48:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "655a0bbf-7515-495b-84db-b4918f15a37e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.8982,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-14T10:03:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6b609309-959b-42b0-94c7-772f4a9f4310",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.9033,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-14T10:18:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e52682b5-2678-4e7e-a64a-decb47a783bb",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.9071,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-14T10:33:48.284Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2c910d85-2858-49e6-9505-0efcd27fab45",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
     "value": 0.9193,
     "dataType": "float",
     "round": 19,
-    "timestamp": "2025-11-14T10:48:48.284Z"
+    "timestamp": "2026-10-20T22:55:41.304Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "078d1629-d370-480d-a95e-b6baca76872a",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "recall",
-    "value": 0.9628,
+    "evaluation_measure_id": "3f9d082d-f19e-462e-9161-de60794f311f",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "ppv",
+    "value": 0.9243,
     "dataType": "float",
     "round": 20,
-    "timestamp": "2025-11-14T11:03:48.284Z"
-}'
+    "timestamp": "2026-10-20T23:10:41.304Z"
+}' 
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "60ab0e6f-8fa9-4ca2-9f02-a6ecadd9831d",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.5242,
+    "evaluation_measure_id": "64b9256d-65ec-4d6e-8603-8d95517c01aa",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.7374,
     "dataType": "float",
     "round": 1,
-    "timestamp": "2025-10-28T00:00:46.337Z"
+    "timestamp": "2026-10-27T21:33:18.185Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6e8e14d9-160f-4e17-ac2b-ecf94d0bc3ff",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.5206,
+    "evaluation_measure_id": "8eb0100e-1ea0-4c14-8c13-c820ae9ec121",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.7584,
     "dataType": "float",
     "round": 2,
-    "timestamp": "2025-10-28T00:15:46.337Z"
+    "timestamp": "2026-10-27T21:48:18.185Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a86ec195-68db-4a0c-b2ff-2d81e02f262b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.5301,
+    "evaluation_measure_id": "459f9a9f-b948-4226-8bb9-403a4c0ea76f",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.7845,
     "dataType": "float",
     "round": 3,
-    "timestamp": "2025-10-28T00:30:46.337Z"
+    "timestamp": "2026-10-27T22:03:18.185Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2b2a5d13-88e4-45b8-bf97-de858dbaeda7",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.5651,
+    "evaluation_measure_id": "3c8ce764-39ca-4982-bbd3-a95522d530b6",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.7756,
     "dataType": "float",
     "round": 4,
-    "timestamp": "2025-10-28T00:45:46.337Z"
+    "timestamp": "2026-10-27T22:18:18.185Z"
 }' &&
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ff0d2e52-eb4b-47e7-8d95-64db7edd9889",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.6119,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-10-28T01:00:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "aa1cf4d0-c725-4b55-b326-b34756e248c6",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.6351,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-10-28T01:15:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d6b27f50-9082-474f-b40e-c5ef9e28e6a7",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.6649,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-10-28T01:30:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f7540663-b08b-4368-84f4-45a79080d93b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.6667,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-10-28T01:45:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7570b9c0-4b64-49f4-b5c2-43deb7444e41",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.6993,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-10-28T02:00:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "558a1be9-0ea6-4856-a731-45e49ee7ca85",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7316,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-10-28T02:15:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5116f783-dfb1-4a8b-bacd-aecec41adf65",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7571,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-10-28T02:30:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "85e6bdde-7b6f-49b1-b566-e3e29e23656f",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7824,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-10-28T02:45:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "23da7b93-dffa-42f6-aaff-10143fa5b4b5",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7862,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-10-28T03:00:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "334987e1-7b08-45c2-afc1-a59ffec84530",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7670,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-10-28T03:15:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "37aab1d5-181a-4035-a390-a9ac4e7ec49a",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7608,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-10-28T03:30:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "75cb3386-fe39-4ca4-9968-33d3cdd0fc8d",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7463,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-10-28T03:45:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e7946dfc-1aba-4065-bdfd-e069b40fed87",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7431,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-10-28T04:00:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "da970d60-5902-46ae-bfe4-826294ac64d9",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7507,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-10-28T04:15:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dd8cb6b3-cdd1-4366-943f-5a57ea557b0b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7618,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-10-28T04:30:46.337Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "06dfa872-6dd4-4e7c-9c11-052436aaf159",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "recall",
-    "value": 0.7713,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-10-28T04:45:46.337Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8d1a5b0f-994f-4ee1-a260-967b9665b01d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.5837,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-13T23:22:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1f07328a-d78e-4987-b84d-cf22d79ec9ba",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6021,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-13T23:37:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "17aacc54-33e6-4ef6-906b-9fdb10591831",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6212,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-13T23:52:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8e54b9c9-5c74-4bf5-80d2-e1dc601a0a24",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6097,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-14T00:07:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "76f6fd6d-5aff-4920-b64e-acbac508e334",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6123,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-14T00:22:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ef6f9ffc-ba74-42dc-aaa0-c6f630376e57",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6503,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-14T00:37:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b126e29d-02c1-452c-8483-542cd521310a",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6782,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-14T00:52:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d2a23024-b7e0-416d-bff5-2e2a7b7c252d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6653,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-14T01:07:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "29df1abc-0279-4665-b8c9-6b90c23942f0",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6751,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-14T01:22:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9a5a440a-583b-4c3f-877d-d93fc7f71572",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6635,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-14T01:37:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "34be92af-64b3-48d3-9377-8655eda0e401",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6894,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-14T01:52:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1675c9e7-2e1b-4442-946c-799c78a53af5",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6629,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-14T02:07:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ca28508b-c627-4676-b67f-361ebcbcc478",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7044,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-14T02:22:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "70fbc9a5-0087-4f04-9e30-307a94dfbed6",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7185,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-14T02:37:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "26093764-b205-44ee-b9a5-5040b85a4d66",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.6978,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-14T02:52:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "db427618-a84a-4486-8b25-a7d2d37c240e",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7442,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-14T03:07:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4b289847-ac1a-4542-9f41-ab2e531f0f49",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7367,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-14T03:22:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "691c4347-778e-4b46-9ac5-3bac34800d83",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7377,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-14T03:37:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6c331a4b-733e-4fc6-8e8d-53f22a52a614",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7679,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-14T03:52:39.656Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "493effb3-f7e1-4036-b982-9ad472cde702",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "recall",
-    "value": 0.7953,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-11-14T04:07:39.656Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "00ff2cae-169b-4b49-95be-005b517d546f",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-12-18T03:45:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9b7d51f4-756f-4530-b599-79f6367e8d9f",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9892,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-12-18T04:00:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ecaf7345-e564-45f3-b0df-39a5afbd8e8d",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-12-18T04:15:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "53e29ebc-58c3-4efb-8ac6-aef3c28932ae",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-12-18T04:30:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3b295170-121e-45c3-8ffe-02d3f4a2b644",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-12-18T04:45:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b9884a25-ae0f-489b-8b07-d6c2f02c55a8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-12-18T05:00:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b45d0117-e47e-4b3d-b549-ad429574b6f1",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-12-18T05:15:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cda3d730-f8ad-4703-9626-ff3eddb20c52",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-12-18T05:30:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5cffea3c-03a7-49d9-a8da-28ce946fa026",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-12-18T05:45:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "59ad6cc7-bd63-4040-b213-016a235cb25b",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9614,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-12-18T06:00:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "12b2b24a-248d-4406-bfbb-3e0d74da53b0",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9455,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-12-18T06:15:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2dfdab39-2bbc-4da9-8d9f-55fc38842096",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-12-18T06:30:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c9edcae4-8b22-49d3-93e6-bd4d6bea028b",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-12-18T06:45:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5a626500-0c23-4867-94fb-0cde183f9064",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-12-18T07:00:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9797a192-409e-4fa9-b489-14b91de6f7ea",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9846,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-12-18T07:15:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b935e4f4-db90-4069-bf7d-cce3ab11cbc0",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-12-18T07:30:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "546b12e0-9e64-4f33-8887-54dc0cb00720",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9634,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-12-18T07:45:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2f021cbb-9bf6-46b2-8765-ea283f703f4f",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-12-18T08:00:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3cbb9f80-085a-40c6-aab3-b566be943ab2",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-12-18T08:15:49.019Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b1ea7ac5-d394-41d1-8b40-6b0fbfa580cf",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "recall",
-    "value": 0.9809,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-12-18T08:30:49.019Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "752632b6-5bad-4049-95d2-cfbe166e9fad",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.4876,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-10-21T16:07:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8c301fbe-6975-4c5e-a322-9c58052c91ee",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5069,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-10-21T16:22:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c9f3796f-2f10-4151-9274-0034469c01eb",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5318,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-10-21T16:37:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "11a08810-3972-4dfe-aa7e-57e85f06342c",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5288,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-10-21T16:52:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "8ff317f4-f4d1-4a6b-b260-59d549d9bcb0",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5235,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-10-21T17:07:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "bfee6b90-5a8d-4015-ad9e-c4fb67bd523b",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5499,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-10-21T17:22:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "83457054-70d3-4f5c-98ce-56e1af19de99",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5769,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-10-21T17:37:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e052eb76-45f7-47ad-a96a-318463ce4694",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.5856,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-10-21T17:52:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e7cd3cee-98be-450d-b5f8-563a9e15e4e8",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.6203,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-10-21T18:07:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ea208692-afed-48f9-bb0e-0f742b3e2fc7",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.6486,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-10-21T18:22:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "468ebf90-c921-4598-a16e-873b715c939e",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.6457,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-10-21T18:37:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "733471f8-729e-4e26-9418-1a70b370293a",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.6830,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-10-21T18:52:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6417e4b5-5ad6-4b12-b4ed-db4978bfbc53",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.7178,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-10-21T19:07:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "924b76e8-7361-4e1c-b80e-01f6c7cd6a76",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.7270,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-10-21T19:22:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d1748afa-bdaf-4359-bca1-e97fda769661",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.7764,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-10-21T19:37:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f54d93e7-3553-4917-bc23-5282f86d74a7",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.8173,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-10-21T19:52:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "37c809b8-1d97-4b0c-9aa8-ceae8d60a19e",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.8100,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-10-21T20:07:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "50b367cc-c787-485a-9801-49505f178307",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.8490,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-10-21T20:22:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2bb59b63-63a3-408c-9c32-9d31f5e34895",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.8761,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-10-21T20:37:45.065Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "549ab742-54af-4d37-927a-339f6160d733",
-    "experiment_id": "c961e044-eb99-4182-aad8-caa4c7d34e3b",
-    "experiment_name": "Research Question 1",
-    "name": "f1",
-    "value": 0.9141,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-10-21T20:52:45.065Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d0da7069-9522-4e03-943c-27bd6b4bfa5b",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
+    "evaluation_measure_id": "6d0781b1-304d-4602-b73d-2a6fdeb24850",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
     "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.7063,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2026-01-06T07:54:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "0053aae7-6166-4b78-9035-bb0cc92c060f",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.7053,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2026-01-06T08:09:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "943de3ef-d7ad-4d09-870c-47c7f2a8543c",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.7210,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2026-01-06T08:24:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "60a83a93-de53-4f4a-bc4e-f6a69f5207d6",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.7581,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2026-01-06T08:39:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "05fa399f-050b-45d6-ad7f-9961ffabc2dc",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.7994,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2026-01-06T08:54:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "229977a4-5303-487e-85a2-4c421311aec2",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.8147,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2026-01-06T09:09:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6d55ee50-233b-4814-9dd9-ae19c1e94216",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.8370,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2026-01-06T09:24:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "be15b33a-6831-485d-acb8-ce3c320c2209",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.8701,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2026-01-06T09:39:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "9a20e764-de11-4240-b2f0-3302848e3b16",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9093,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2026-01-06T09:54:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "afe6980a-b166-4020-8314-2780261a631b",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9024,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2026-01-06T10:09:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "4b23aa77-8437-49a2-b871-399c438d2608",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9456,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2026-01-06T10:24:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e3c2fba9-1f25-4057-8461-b2f91adf7deb",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9478,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2026-01-06T10:39:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2f2a6f8b-cb41-47ca-8336-4c050456fc7c",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9265,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2026-01-06T10:54:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ff6aaf9c-36bf-4c58-b7d7-7f699af8ae53",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9261,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2026-01-06T11:09:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ac39ea8a-2903-4272-9425-0ffc5d8f00c6",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9308,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2026-01-06T11:24:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6c04f6c1-a488-432b-bdb6-3adbdf46e63e",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9549,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2026-01-06T11:39:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c4e2b72e-09ab-4273-9f88-c5096c33c8a9",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2026-01-06T11:54:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f2352c6f-134f-4728-9308-d4ec31629641",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2026-01-06T12:09:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c8f6a728-1203-436a-ad8b-8d95433c7c12",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2026-01-06T12:24:24.008Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6b139597-a2e3-4cf3-92cf-3ee7dfc5500f",
-    "experiment_id": "8400a55b-5eb7-4d8c-ab74-b94f7ee29893",
-    "experiment_name": "Research Question 2",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2026-01-06T12:39:24.008Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3f6a3ea3-1f8f-482e-b4d8-10486d22030a",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-10-22T03:39:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c2391c3f-b52b-42a8-a50a-5d1c43f9fe3c",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-10-22T03:54:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e70309ec-8ef0-4c1b-bcdb-38fc77f28f69",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9676,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-10-22T04:09:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e9ec4415-d397-4f00-8004-1e8b65ac62f8",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-10-22T04:24:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f5bd3394-cc24-40ef-b692-33a76e0c63a7",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-10-22T04:39:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "c72a8513-69c2-4f31-bd8e-695e0bdf517e",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9854,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-10-22T04:54:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fbe82312-9d56-4b4b-a355-28aef5565700",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-10-22T05:09:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1d749a84-7639-49c0-a093-4c3ab305ee46",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-10-22T05:24:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e8c0a1fb-e64b-465b-af70-a87966ec6987",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-10-22T05:39:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a8c7a536-6721-4a99-82ef-91abe1142aba",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-10-22T05:54:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a7b6a441-f43e-4c89-af78-e24e9aa888ff",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9752,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-10-22T06:09:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "99ecb170-f35f-48b5-84d5-abbe13e57a1e",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-10-22T06:24:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "84dccb04-41ac-4aef-9ed6-b7e1b23e8546",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-10-22T06:39:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "42ce126f-4582-4a68-a293-79aa74ddca9b",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-10-22T06:54:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3c563c6a-bd4f-45a3-9c79-b58cf943e908",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-10-22T07:09:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7d278305-10cb-4bed-82b3-c008b36f5b0f",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-10-22T07:24:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "127e1eec-9d41-4f60-a2da-8ea0c56909d7",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9839,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-10-22T07:39:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "1a28088e-221d-435b-aed9-a3c2f68d5298",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-10-22T07:54:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6153f5c3-0563-407e-b41d-641e39a9d78a",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-10-22T08:09:03.323Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "26101717-bb05-4537-a823-ce928e0dee2d",
-    "experiment_id": "4410c7e6-f288-47c5-a7f3-1bcfb111ec13",
-    "experiment_name": "Research Question 3",
-    "name": "f1",
-    "value": 0.9900,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-10-22T08:24:03.323Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "58ab93ea-8e34-405e-b0d5-0a5897f3657c",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7109,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-12-05T04:22:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "99d25aa5-f69d-4df6-9881-15045b64728f",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7302,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-12-05T04:37:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f9fc35a9-5994-49a4-8a1a-7bef4f99ed4a",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7438,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-12-05T04:52:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "86bc17e8-8d8e-4372-a3fa-d47f4756a82b",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7321,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-12-05T05:07:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e5175c09-71b3-4544-95db-606f9342d406",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7541,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-12-05T05:22:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "dc0c0ad2-09d5-43fa-96ac-01d3bffad1cd",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7838,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-12-05T05:37:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cfece222-c08e-45cf-b9f0-160e5e417957",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7638,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-12-05T05:52:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "5bf704c9-6a85-4c38-85dc-d1270f5c42ca",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8061,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-12-05T06:07:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ff986b07-c14c-43bb-91cb-e347d680c863",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7891,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-12-05T06:22:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7f465b1e-5d15-4c30-911a-a501dd342a6e",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8011,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-12-05T06:37:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "f470dfb4-f97e-4e5d-88b1-4099cd2ceb9d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7936,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-12-05T06:52:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "360f0258-b486-4044-93b2-c4508628b57b",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7908,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-12-05T07:07:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "a88e7329-2ba2-4b2c-9cd5-743a2eca606d",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7936,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-12-05T07:22:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "da5d00d9-c6e9-4edc-963e-b322790f6875",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.7942,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-12-05T07:37:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "89b602ff-5302-406b-92ca-769dd9539d38",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8430,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-12-05T07:52:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "eff11d01-d839-4714-a983-39c6d1b7dbd0",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8510,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-12-05T08:07:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ea8a29a7-9658-41cd-8074-5409500e41a2",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8492,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-12-05T08:22:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "809c4c42-5117-41aa-963c-2577e70ece70",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8736,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-12-05T08:37:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "3b9ddf84-3e55-4785-b922-c2cab1071a49",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.8689,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-12-05T08:52:39.271Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "20667435-7006-4ea5-80e1-276a185015b9",
-    "experiment_id": "969c10ca-2bf3-49b4-b21b-e610f08c119a",
-    "experiment_name": "Research Question 4",
-    "name": "f1",
-    "value": 0.9000,
-    "dataType": "float",
-    "round": 20,
-    "timestamp": "2025-12-05T09:07:39.271Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "08952391-70db-4edc-856b-a2006ee3fbd8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5010,
-    "dataType": "float",
-    "round": 1,
-    "timestamp": "2025-11-22T09:57:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "2ee7ac49-b486-45a3-aeab-6a9d9d25306e",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.4972,
-    "dataType": "float",
-    "round": 2,
-    "timestamp": "2025-11-22T10:12:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "32d3ffb3-dee5-4ff1-81bf-925d7c85ab53",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5512,
-    "dataType": "float",
-    "round": 3,
-    "timestamp": "2025-11-22T10:27:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "ff98146c-f80a-4dd2-a1c5-59f488586c75",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5830,
-    "dataType": "float",
-    "round": 4,
-    "timestamp": "2025-11-22T10:42:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b4a3182a-a075-49cc-bc17-e5cdef4d73cc",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5704,
-    "dataType": "float",
-    "round": 5,
-    "timestamp": "2025-11-22T10:57:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "67a4f634-40bb-4ca4-9097-a6fa3fb628a6",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5662,
-    "dataType": "float",
-    "round": 6,
-    "timestamp": "2025-11-22T11:12:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "43b6c68d-0ca1-4eb3-af8d-0b6468495590",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5972,
-    "dataType": "float",
-    "round": 7,
-    "timestamp": "2025-11-22T11:27:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e8e690f8-08c7-4df7-8a11-78e2643ca4b8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.5965,
-    "dataType": "float",
-    "round": 8,
-    "timestamp": "2025-11-22T11:42:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "fd76d769-bf5c-4b07-9e89-ea584de28bc3",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6014,
-    "dataType": "float",
-    "round": 9,
-    "timestamp": "2025-11-22T11:57:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7c389e9b-061a-4941-b5df-15d2e2265d77",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6185,
-    "dataType": "float",
-    "round": 10,
-    "timestamp": "2025-11-22T12:12:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "cf4b151f-42db-4a70-ae2e-4ef8c13b3f6d",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6559,
-    "dataType": "float",
-    "round": 11,
-    "timestamp": "2025-11-22T12:27:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "89401f2d-f830-464b-b7c4-bb9a8b2a6afe",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6698,
-    "dataType": "float",
-    "round": 12,
-    "timestamp": "2025-11-22T12:42:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "e1b3fadb-a574-4a33-874d-8ea1b95ec48f",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6712,
-    "dataType": "float",
-    "round": 13,
-    "timestamp": "2025-11-22T12:57:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "d6e6e893-6efc-4edc-8bdd-c81b3ab78b50",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6714,
-    "dataType": "float",
-    "round": 14,
-    "timestamp": "2025-11-22T13:12:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "01f8f6e2-3ece-4266-ab76-1b4db5c9486c",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.6953,
-    "dataType": "float",
-    "round": 15,
-    "timestamp": "2025-11-22T13:27:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "7be3234e-8ebc-4e0d-87cd-70fb9549fd6f",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.7344,
-    "dataType": "float",
-    "round": 16,
-    "timestamp": "2025-11-22T13:42:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "12e66b0b-c25e-4568-a7e2-0c272cc13ba8",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.7548,
-    "dataType": "float",
-    "round": 17,
-    "timestamp": "2025-11-22T13:57:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "517bc8a2-ed4c-45c9-a2cd-1a732bf10999",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.7868,
-    "dataType": "float",
-    "round": 18,
-    "timestamp": "2025-11-22T14:12:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "b46e9839-bc15-4fff-8834-e6f2b3b52d40",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
-    "value": 0.7772,
-    "dataType": "float",
-    "round": 19,
-    "timestamp": "2025-11-22T14:27:31.224Z"
-}' &&
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "evaluation_measure",
-    "evaluation_measure_id": "6bbbab6f-62e3-4d53-bb47-39fb72c31f8c",
-    "experiment_id": "83cdb0cb-5c63-4662-ad88-de6858ab804e",
-    "experiment_name": "Research Question 5",
-    "name": "f1",
+    "name": "ppv",
     "value": 0.7901,
     "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-10-27T22:33:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "79ce7c9d-f530-45c5-a0ee-ee432a5ea6ff",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8108,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-10-27T22:48:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "42fe2712-0454-4ae5-8e89-121a71132e2f",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.7985,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-10-27T23:03:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d8f31a3e-1060-4b40-abb6-616a534b8b9c",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8210,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-10-27T23:18:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "df195a49-885e-4602-ab26-53ba1c2673de",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8373,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-10-27T23:33:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6afe67c3-3ed1-42dd-8c4d-011649f0c107",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8517,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-10-27T23:48:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1a0267fa-633f-4480-8731-d487bc190a8a",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8405,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-10-28T00:03:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "dbba4bcf-d377-49db-8b5c-a882fe3f43a2",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.8708,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-10-28T00:18:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0584eff2-4255-40f2-a069-c9460d168ecd",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9106,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-10-28T00:33:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "15023fdd-41c5-4023-9ea1-4931d92531e0",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9241,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-10-28T00:48:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "bd1c8c9c-5882-4555-93cb-f10b7cc70a3e",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9416,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-10-28T01:03:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5c005cff-2682-4009-afed-d3da62cc9d13",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9355,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-10-28T01:18:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "45515a6a-d320-4c0b-b136-232bd5933ab8",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9221,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-10-28T01:33:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a54ae45f-bf31-4815-98ee-219c1a2aecd5",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9311,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-10-28T01:48:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f354f977-5cd0-4b10-8c1c-e0346a13e2c2",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9477,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-10-28T02:03:18.185Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "42d1b5ed-d980-44e0-94ca-dd1a5a4fba8b",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "ppv",
+    "value": 0.9539,
+    "dataType": "float",
     "round": 20,
-    "timestamp": "2025-11-22T14:42:31.224Z"
-}'
+    "timestamp": "2026-10-28T02:18:18.185Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b7e1071b-8e9f-4364-b927-b9f4b9a275ae",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5204,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-28T07:29:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "30c50b31-ab51-4a59-8c8f-1c4551e70e1a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5311,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-28T07:44:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0bbf7fd8-ca7a-46a7-9182-c8003711089b",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5109,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-28T07:59:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "046e0c47-a335-4ab2-9c44-8b22ddd960f1",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5635,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-28T08:14:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "41890927-f1cb-4248-8797-2bea72b65ba7",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5976,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-28T08:29:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f0cce71c-1e50-43f2-8279-acb3ec7216d2",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.5968,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-28T08:44:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "06d758ee-55dd-4f91-8519-e73f28eb3a0d",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.6253,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-28T08:59:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e546f997-30a6-4a5f-9ed9-35533cf26614",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.6330,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-28T09:14:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4152f236-9adc-4c6f-932e-c8d43f62210a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.6621,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-28T09:29:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "67d8520a-2630-4ccd-8666-64db1d35be29",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.6507,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-28T09:44:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "07c2044d-33e3-4b06-b473-ddfe652e103f",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.6519,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-28T09:59:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fe50f663-1e77-4207-8d37-d46bdd989714",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7067,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-28T10:14:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "15b1968d-5022-4ac0-aab0-b24ceaf51c56",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7007,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-28T10:29:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a5a4da58-dece-4883-acb2-d1f76d95901c",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7035,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-28T10:44:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8079fe04-57af-4a69-9cb7-314374b555cd",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7372,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-28T10:59:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "67813529-6b05-49d6-815f-0f1abb53991a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7194,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-28T11:14:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6425f5b5-fe7e-4804-aeb1-650d57ce764a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7712,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-28T11:29:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4ba9a96b-2ab2-4810-86cc-4d386dd54e27",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7807,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-28T11:44:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2b432028-48fc-4988-9081-cce7a8b5efa6",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7793,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-28T11:59:43.895Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3f863a82-93dd-4f35-893f-4f17f4364dbe",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "ppv",
+    "value": 0.7598,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-28T12:14:43.895Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c037810f-1244-4562-9a69-4c1d64b4f6c4",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.5176,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-15T04:55:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "983671b9-1510-4acd-8a51-e9de7d0f67fa",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.5669,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-15T05:10:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "abb1d7ec-936c-4531-b276-612eabff5864",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.5999,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-15T05:25:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "87076d0a-ceae-4779-8708-6662f888172c",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.6280,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-15T05:40:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2d253008-67f5-4843-9c2c-319e6acc66be",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.6428,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-15T05:55:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f39d2f60-78e6-4df0-87b1-c5f9d49799f4",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.6862,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-15T06:10:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a1346fb2-8530-431a-b391-b682a32e48b2",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7142,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-15T06:25:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e5a7c6d6-27f9-4beb-a9fb-d1bf6c4ceff0",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7277,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-15T06:40:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1b730d2b-908b-4d0e-bf17-701f45cbda66",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7053,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-15T06:55:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8d798a89-a563-4f1a-ac66-38ad262380b8",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7425,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-15T07:10:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "667297ee-2ccd-4221-a365-8309c99ba604",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7292,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-15T07:25:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4a60bc2a-f98b-43a8-a87b-ee3f223387a6",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7320,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-15T07:40:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4881e514-1faf-402c-a911-3034457ccef0",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7621,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-15T07:55:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6ad93d5f-6100-4195-9a02-8dd76df8055f",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.7803,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-15T08:10:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d1615097-5f09-406a-80ff-6aa3496d6735",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.8102,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-15T08:25:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "dffa5d78-d684-4395-9fa0-9278a46bd183",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.8498,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-15T08:40:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "eac3444f-d18c-49dd-93c5-d53b8445119c",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.8487,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-15T08:55:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7a79bfb4-d8d3-428c-8ece-f760b73daddb",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.8558,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-15T09:10:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c507d8d7-7001-4042-8fe6-b6302a65e8af",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.8888,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-15T09:25:01.428Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b252516a-7278-4ae4-b8dc-5bd8c64b07b8",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "ppv",
+    "value": 0.9055,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-15T09:40:01.428Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b431dbcd-7a74-4251-be23-08779bb4c482",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.4934,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-25T13:54:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "194a769f-6474-4058-a258-b012751202f0",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.5001,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-25T14:09:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "94cd117c-a12a-46a1-b79e-fd8089db1ef9",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.5426,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-25T14:24:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "498df783-14ff-47fe-a86b-a9aa69883792",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.5799,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-25T14:39:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ab2feb86-3472-4677-90b9-b8a702467271",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.5736,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-25T14:54:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "765b1e51-34d1-434c-9eec-3b664079040d",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.6217,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-25T15:09:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7351125d-9fc1-43b6-a189-d8453f783ebe",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.6228,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-25T15:24:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "56b6d6a0-cce7-404d-9daf-587e800426bf",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.6427,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-25T15:39:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "548f92be-5464-4cba-a44a-bbabd5ac9a38",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.6774,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-25T15:54:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "246ecd32-776a-48b4-814c-ce246dcb8e60",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.7246,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-25T16:09:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "463a1df1-6e7d-4aef-a96b-196c1cc5e5e4",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.7617,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-25T16:24:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "546bc60a-3e1f-4bbd-a182-3dff4cf68aa0",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.7825,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-25T16:39:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f51af577-a534-4693-a5a3-acdcc31f77f2",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.7996,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-25T16:54:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cb488436-cc29-448d-a01b-4757cdb02afc",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.8110,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-25T17:09:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6c6fd611-ec9c-496c-961d-c44c358ec43a",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.8551,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-25T17:24:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "93a005d9-4496-4322-9f00-9363eb6b086b",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.8845,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-25T17:39:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5f8cabea-64a4-4325-9559-09810acdc4c8",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.9140,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-25T17:54:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "13a702dc-36d7-48ae-b063-c274c6e1a6c7",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.9552,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-25T18:09:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2a24889e-8084-40d9-afd3-53d0b2612410",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.9577,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-25T18:24:33.096Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "365c6c98-bb35-486a-abf0-3091c647319c",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "ppv",
+    "value": 0.9881,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-25T18:39:33.096Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8b8699d2-f187-4a00-8391-93c485ca195c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.6359,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-12-05T10:07:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "187187bb-fec2-4c57-8592-33710cca4f39",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.6680,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-12-05T10:22:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c27a487b-67c6-4355-bda6-e0c34d947d13",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7008,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-12-05T10:37:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "77b5ab03-0d26-42aa-8961-783e56a900ed",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7124,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-12-05T10:52:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "18c903ef-3e3e-40d3-8ef0-3cf6f2b9de92",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.6888,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-12-05T11:07:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "dade06d8-7ba8-48ab-b57b-bb18d35ffcc7",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7356,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-12-05T11:22:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "68dc30e0-e853-4f6b-a26c-8e13d3c0ef64",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7648,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-12-05T11:37:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "384ad7dc-6d9e-47dd-a194-581b36cf207e",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7709,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-12-05T11:52:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a53b0bc7-c57b-41de-ae22-6c1b07fc3778",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7689,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-12-05T12:07:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d89860c5-20da-4bce-bd51-f0510ae566df",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7966,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-12-05T12:22:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7ca7988d-06a3-4122-a49b-b77ce20bec19",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.7998,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-12-05T12:37:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ffe34afa-344a-4065-a06d-54cef4bf9bd2",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.8504,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-12-05T12:52:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5d392403-6565-4924-a154-cc370280f16d",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.8496,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-12-05T13:07:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ff03b9f2-df16-4163-ab6b-b7cef81d0007",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.8939,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-12-05T13:22:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e6f75baa-e3cc-4db2-9b14-5cb7e13d2502",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.8852,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-12-05T13:37:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e361e3b2-106f-437a-9209-7a20e9256c12",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.9170,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-12-05T13:52:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b95add4e-2a66-4ae0-9cf8-20b472206d3c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.9353,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-12-05T14:07:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0e4e3376-16f9-499e-8d1d-1d9f11c5d92a",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-12-05T14:22:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c3ff2d53-6828-4256-8dbd-3d6ad6f3a664",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-12-05T14:37:19.796Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "64d91a25-09e6-41c5-b03c-64564fee0fa4",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "recall",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-12-05T14:52:19.796Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b6b29cc8-9018-411c-bb55-171a272a4663",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.6463,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-11-19T15:09:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9ad7875b-1821-44a2-b695-cd1da4e91f6e",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.6563,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-11-19T15:24:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f97a805a-998a-4730-b748-58f7a5dbb4e6",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.6966,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-11-19T15:39:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f6bdbd2a-8b22-42e6-98c5-df85c338db23",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.6922,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-11-19T15:54:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "90bf5e15-0201-47af-849b-498317d059ae",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.7168,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-11-19T16:09:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0538dff5-c767-4cbc-8187-6037704005ce",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.7232,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-11-19T16:24:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6c2e2eaf-7221-4ea9-8454-fc17d8719972",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.7295,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-11-19T16:39:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1efa0159-34ef-467c-b8ac-298745145f2e",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.7352,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-11-19T16:54:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a8584236-5e5d-41fd-a9c9-90ad1f3235b9",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.7867,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-11-19T17:09:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "393a8a62-ba4f-4fc2-8865-8ecfe14ed360",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8242,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-11-19T17:24:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4f4dd530-0333-4bb1-800a-99eea2ab63d5",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8356,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-11-19T17:39:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8d37e7ed-315a-4c3a-8f8e-63c3e418d67f",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8250,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-11-19T17:54:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "36d7cfc5-1318-4687-9920-b070fd6cf12f",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8424,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-11-19T18:09:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d6d8ba94-2221-4de1-a92b-b5ca9c5710c0",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8439,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-11-19T18:24:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "36fe3e37-9fc5-4bc8-ac36-7f647db0d4d4",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8438,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-11-19T18:39:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b0b3d40a-58ba-40dd-a244-adbcbb568289",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8284,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-11-19T18:54:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8de013e0-d614-41b0-baaf-5249171712f9",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8584,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-11-19T19:09:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "77b65fe5-f210-4caf-8cba-f8e7d7be55a7",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8677,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-11-19T19:24:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "523b603e-5da2-44e8-bcab-5f4dcba50016",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.8976,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-11-19T19:39:50.374Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "915d0c4d-0b66-4c9e-ba75-e1a70b123f02",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "recall",
+    "value": 0.9383,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-11-19T19:54:50.374Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "597a479d-9902-4426-a768-b9df5f5e7218",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5048,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-10-25T11:03:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7e774121-8e9d-4352-a98f-81715ffcba08",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5036,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-10-25T11:18:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a54c8240-907a-4587-93e4-3b62b5e15b9a",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5140,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-10-25T11:33:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a4d4b526-1a14-4fd6-a59d-469e78716fd4",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5544,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-10-25T11:48:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6c972734-4bf9-4ac0-a512-d1eb9d3da9a5",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5593,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-10-25T12:03:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e66ffd4f-cd1a-4e1f-9c1e-075b759d77f0",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5859,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-10-25T12:18:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0341d591-6d2c-444a-be14-af60471627f8",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.5885,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-10-25T12:33:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d1979a5c-a9d2-4db8-9eb1-1fa6d8917c4f",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.6018,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-10-25T12:48:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c672dd3a-8018-4194-bcb2-d39e114026a4",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.6271,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-10-25T13:03:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "58bc6255-c10c-4c11-8200-6b44a89168c1",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.6843,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-10-25T13:18:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "de3d4c8c-005f-4b15-8afb-9ff0654304d9",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.7418,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-10-25T13:33:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "38efffe5-4c2a-450e-a02a-91fd2613f91b",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.7351,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-10-25T13:48:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0bc70c7b-d2fa-43ed-a29f-4875ee473a51",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.7804,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-10-25T14:03:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1fdfa6fe-2e1b-46d1-b170-eb997c10aef1",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.8267,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-10-25T14:18:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "34b48e1f-24e9-4f07-a2de-ea107508c9dd",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.8250,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-10-25T14:33:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b39b6ec4-6709-46de-bb52-0ceaf605b89d",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.8666,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-10-25T14:48:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e6aaded1-3ec1-4269-8182-32e83cc5f827",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.9104,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-10-25T15:03:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "58b89187-91f4-40df-80d0-cf182fc3188d",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.9213,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-10-25T15:18:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "77e1b89f-184f-4e35-8215-9a9a9c921c73",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.8923,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-10-25T15:33:47.787Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "901f06f8-b26b-4486-8c7e-eb615668b53b",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "recall",
+    "value": 0.8851,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-10-25T15:48:47.787Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "91ed10c0-3de2-4215-b35a-7c14fc8bec9c",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5237,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-11-09T22:01:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "bc8156f8-1d6b-4e10-b2c2-58d8e37cbb2a",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5504,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-11-09T22:16:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c3692652-7311-49ca-b39a-b5c05696bb67",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5763,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-11-09T22:31:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8c703df3-dd6e-47e3-a26e-8e05b94c9554",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5726,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-11-09T22:46:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c1006cd1-f82b-4ae2-be4c-d59838582303",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5535,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-11-09T23:01:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f5514070-8c93-4ff1-a3f9-dce5682e52a6",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5322,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-11-09T23:16:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9394220e-f9ff-4d17-983d-19b288bbc887",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5412,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-11-09T23:31:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f64af7dd-35e1-42ba-b91e-467e1af0597d",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5199,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-11-09T23:46:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d972d871-068c-446b-82ca-4ddf8f82132a",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5410,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-11-10T00:01:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "bbb2aaf2-8724-4e8a-952b-fd3c7532de00",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.5578,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-11-10T00:16:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "95de2880-1bd3-4cfc-baa2-e2448df49537",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6031,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-11-10T00:31:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f5acabcb-8eba-47f3-b4a3-a3b587947773",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6068,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-11-10T00:46:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "587a0c37-901f-4de5-ad32-90967fd09439",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6127,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-11-10T01:01:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c8ae2a1b-e938-4362-b90f-6ae455ec9a56",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6532,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-11-10T01:16:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d2399a09-fb45-48c9-bf6a-a0152ec3108d",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6450,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-11-10T01:31:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cde0046f-a292-47c9-9a56-bcc47bf76c71",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6711,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-11-10T01:46:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "aaaf41a4-3bb7-4d67-9238-c938f051d743",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6682,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-11-10T02:01:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f74c3886-1c17-4b72-9afd-b97882279369",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6640,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-11-10T02:16:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d991abe1-40c6-490e-94d5-130926c29f44",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6932,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-11-10T02:31:42.801Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4d3dbc76-d909-496f-9ec1-3a8c26a481ca",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "recall",
+    "value": 0.6828,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-11-10T02:46:42.801Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d343c8d4-10a8-471d-aee2-99413b932a34",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5439,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-25T02:47:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "44364787-0bff-4f36-bee9-464422460112",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5320,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-25T03:02:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "040d94f3-ff27-45b7-808a-c41a95ed3e67",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5218,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-25T03:17:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "729a6321-5b9a-44f2-8fc4-2f4314e453b7",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.4999,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-25T03:32:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "71da40ab-e1d0-4718-92e5-1edc85f03580",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5142,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-25T03:47:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "23841423-559d-4819-b296-028f49169be5",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5116,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-25T04:02:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "0c776ccb-0eed-461b-b005-7894f356bac7",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5348,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-25T04:17:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "de6f7690-ea2e-44b9-a02f-e0571480a7db",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5768,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-25T04:32:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cdefe6a4-0f63-4eb3-a606-62e5de85a75c",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.5921,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-25T04:47:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3141fdca-1452-4705-aa37-435e86e1eddc",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6191,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-25T05:02:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3917249f-52ef-47ed-83d0-b64533ec1d38",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6074,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-25T05:17:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6e638727-93a3-429b-916f-d28021f7c815",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6057,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-25T05:32:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "072d63ef-055a-4b69-bf2b-088f230e7b5e",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6009,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-25T05:47:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2ba94092-c75b-47fe-bb84-d873f938803f",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6270,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-25T06:02:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f1a3a511-3bc0-4346-9cc7-03d4eabb20ce",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6269,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-25T06:17:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "87530e8f-6acd-41be-b6f2-f414bfaa403b",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6117,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-25T06:32:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "15433b8e-21ce-4eb4-8415-fd6a3cf70bb1",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6223,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-25T06:47:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b6d44b6d-327b-45c3-b18f-bdd4ef4f6c71",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6418,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-25T07:02:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b4ab552a-958c-478b-ab31-86aa97797e02",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6628,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-25T07:17:55.319Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3d184eec-f64d-4259-9e6c-696fa2da79b7",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "recall",
+    "value": 0.6539,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-25T07:32:55.319Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ce269447-7258-40d1-89a5-7f0ccbff9a2a",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5083,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-12T12:46:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "18554a82-4610-4bbe-88d3-1da2eaac362a",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5387,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-12T13:01:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "908f03ca-ba6d-4d61-84c2-70dc32612df9",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5399,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-12T13:16:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e100c639-cb2d-4f97-b20a-d27db7357add",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5786,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-12T13:31:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cee5ba4b-4a2e-407a-a119-e83b21859b05",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5922,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-12T13:46:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a0a97c10-eb08-4316-9a6c-e2f6b2255a3d",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.5970,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-12T14:01:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "671823f7-992f-4c3e-ad37-0d280c0452df",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6117,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-12T14:16:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e0659c9a-a031-450b-91f6-940f79f4d114",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6359,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-12T14:31:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9198933f-3eac-4abc-bc26-380a646fbe2c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6380,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-12T14:46:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7a149ca8-c98c-4070-b15f-ca364763bbc9",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6429,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-12T15:01:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5183b7e0-5fe9-47e2-a5ba-dfd12a596dec",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6366,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-12T15:16:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9b8506a6-1855-4bd4-a4b7-e9fb46903e4c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6758,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-12T15:31:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "872268d2-1a64-4fc7-9747-2616c9fd701c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6829,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-12T15:46:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "eafc56ed-e32d-40e6-adde-9f705f11c949",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.7034,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-12T16:01:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d4f7c9f1-4131-47e8-a0f0-f8cb4b01701c",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6911,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-12T16:16:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8f89ec72-b625-43d3-9a45-a591fb531d03",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6903,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-12T16:31:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "bb7847ea-0c70-4504-af14-5b8cc0575650",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.6968,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-12T16:46:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cf0391f5-c8b5-43d8-9806-c12654fa3354",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.7191,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-12T17:01:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "91a2916f-bddb-474d-86a5-32f857b2f832",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.7608,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-12T17:16:35.486Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c70a1dbe-5dd5-4479-bfe6-9cf872e3f755",
+    "experiment_id": "12b26b51-066a-4c93-84ec-ea95567afd88",
+    "experiment_name": "Research Question 1",
+    "name": "f1",
+    "value": 0.7611,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-12T17:31:35.486Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4ce490d9-35c2-4742-a449-f6a9e9df80a8",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8107,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-10-31T07:10:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "87245867-853c-4ea3-936e-125e5a777c84",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8037,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-10-31T07:25:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fc572d04-eb71-4f8e-981a-ab807a38f6ce",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8132,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-10-31T07:40:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3fe5b68f-52dd-455f-80ec-0b0d47105162",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8337,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-10-31T07:55:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "2064a2b6-742a-44e9-bce3-32a114930426",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8414,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-10-31T08:10:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "cead7d32-e850-40c1-839f-5fa8020196cb",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8710,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-10-31T08:25:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "17f2e3e2-790f-4485-ab72-bc5b5af27a01",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.8986,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-10-31T08:40:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1fb361c8-9e26-4960-88e2-4469408d7ccd",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9007,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-10-31T08:55:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4aa086ce-e36b-4399-9ca4-2b18c447d5ad",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9334,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-10-31T09:10:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b8627fb3-f272-4e25-92e9-d7c82d86f9f7",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9758,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-10-31T09:25:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "73f385fb-b1da-47b1-b03c-78a24a3ed550",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9725,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-10-31T09:40:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "73ff5304-0795-4b8c-b19b-c76331d97be7",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-10-31T09:55:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ae180172-7b96-47e1-874f-be7e4d927fa5",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-10-31T10:10:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "695fa75d-710b-4886-a5b3-f2acf448dbc1",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-10-31T10:25:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "237ac6b2-2169-41f9-9543-dd4e6655bf79",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9892,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-10-31T10:40:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "438fb32e-e7b4-4832-a3d2-2a9ec5cda4dc",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9727,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-10-31T10:55:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "83c1b605-1da6-4d6e-92d0-d19056fdca92",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9568,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-10-31T11:10:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "400e783a-479e-494c-8913-5126070a2233",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9728,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-10-31T11:25:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "636e7c20-a9a4-4cd5-8239-4992be23eaed",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9884,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-10-31T11:40:31.898Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "386569aa-5f00-4509-bb66-c0c6d7f1254a",
+    "experiment_id": "1a161c6d-42ce-4658-a39e-3adffd43b8f6",
+    "experiment_name": "Research Question 2",
+    "name": "f1",
+    "value": 0.9713,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-10-31T11:55:31.898Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "5bd8953f-c95a-4e85-89f9-6594ef8664c2",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9068,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-09-30T10:18:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "457c9d8f-a4ef-4319-a8a4-5f65a52c44b1",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9302,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-09-30T10:33:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "63a17e42-bf91-470c-88a9-cf3251a3868d",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9358,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-09-30T10:48:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "eee8f1ea-2f64-4b71-ba7c-a8e1ee427746",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9479,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-09-30T11:03:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "181f9935-d8a5-487b-be56-1b2a401f6b61",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9349,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-09-30T11:18:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "3992af57-5bc2-41be-8700-47492b5f91fc",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9343,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-09-30T11:33:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a2836f34-77d6-4f84-9318-29b5f78b979e",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9713,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-09-30T11:48:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ca082a79-7fea-4510-93fe-be33d4f01f64",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9558,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-09-30T12:03:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "025a295d-faff-4107-85e5-20ac34937da8",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9804,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-09-30T12:18:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b80f5f42-63fe-426f-8b64-8ed324288072",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-09-30T12:33:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "c7f6f5d8-69b6-4135-b190-a3f2ea3c6c37",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-09-30T12:48:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d120f71e-9b80-40b3-83ee-1cd697400ebb",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-09-30T13:03:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6161f960-600b-4840-8076-0e5a6ad995ac",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-09-30T13:18:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fd4bc5b4-c21c-4704-b976-a2f4ce3a4577",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-09-30T13:33:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "8484cf80-77b5-46eb-94c2-04d0714b6eae",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-09-30T13:48:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "07b0eea3-58f0-4080-89e9-02018dc026b2",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-09-30T14:03:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "93223bad-94a6-463a-a70b-9c4346e00948",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9755,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-09-30T14:18:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "fc623344-eb9b-488d-aa3e-2518a2464ef5",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9885,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-09-30T14:33:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "9a0d0d4e-1979-4823-b108-f9f3ea659114",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-09-30T14:48:41.720Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "92709073-a985-43b2-a9f0-517e3af759bc",
+    "experiment_id": "30853beb-304f-461e-be02-949ab68761d2",
+    "experiment_name": "Research Question 3",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-09-30T15:03:41.720Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "6672b12f-58f6-4524-9f87-f60ae20becd8",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.7573,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-11-11T10:57:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7a8ae366-d5b9-4fed-adc3-0b1a1039f1a0",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.7952,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-11-11T11:12:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "dc9f9739-7ac7-4ae9-bbd8-28704a909bf3",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.8447,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-11-11T11:27:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "f65c3ad8-f2f8-4c49-b722-30d9b45a9fa2",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.8407,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-11-11T11:42:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "978a7315-0a5a-4434-a8a3-b5f050ee4268",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.8752,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-11-11T11:57:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e93873c5-b43a-47fb-b847-70fdb4c48c0d",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9003,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-11-11T12:12:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e6514607-7f32-4b51-9287-3b5ae2ad046c",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9159,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-11-11T12:27:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b2fcda15-1985-4185-a0f0-9f385d8f4b5e",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9050,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-11-11T12:42:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4bb4d906-ed49-4732-aeaa-7b2e94287acb",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9621,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-11-11T12:57:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e7c853eb-fad2-494d-be1e-d492c6779efb",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9811,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-11-11T13:12:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "33462915-f6a4-44c5-ad44-31a535318996",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-11-11T13:27:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "59eb76bb-0ec1-4d85-9ab3-e9f56fea2723",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-11-11T13:42:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "91d2c936-c515-4ea3-9c80-f759e2a33c0c",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9800,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-11-11T13:57:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "927e8110-c669-4a3e-be63-bbb1b74c734a",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9875,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-11-11T14:12:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "11ab7816-9ad8-4a17-922e-63d730d5fa05",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-11-11T14:27:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "1af405cb-46c6-4b76-abe8-4b1c4cfde1cd",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-11-11T14:42:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d6d9b8c7-4d92-445f-8ef0-ee3b527556a2",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9664,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-11-11T14:57:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "4749183a-8141-4900-9f64-d2392d2d12c7",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-11-11T15:12:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e8e0f956-8f71-4cc1-813e-591eb2f5cc3f",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9850,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-11-11T15:27:58.630Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "85125269-91ce-4319-81ca-3d7235dc06d9",
+    "experiment_id": "d3147fc9-bc96-4a61-91d2-0270df5d8584",
+    "experiment_name": "Research Question 4",
+    "name": "f1",
+    "value": 0.9900,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-11-11T15:42:58.630Z"
+}' 
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "d85ce933-1653-4127-89ce-c316a45a42ba",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.5581,
+    "dataType": "float",
+    "round": 1,
+    "timestamp": "2026-12-04T10:19:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "05091555-e8ae-46aa-9149-753a5565785b",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.5961,
+    "dataType": "float",
+    "round": 2,
+    "timestamp": "2026-12-04T10:34:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b6fc89f0-1a9e-44cb-a475-d0ba1d45e71d",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6351,
+    "dataType": "float",
+    "round": 3,
+    "timestamp": "2026-12-04T10:49:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "969d1c23-8e41-478f-a64e-89478602aa0b",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6490,
+    "dataType": "float",
+    "round": 4,
+    "timestamp": "2026-12-04T11:04:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "eedc4f58-18b0-4ad4-bda3-894b21fa60fe",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6616,
+    "dataType": "float",
+    "round": 5,
+    "timestamp": "2026-12-04T11:19:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "ccae2bdb-1b23-423f-91dd-4ec888554d64",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6634,
+    "dataType": "float",
+    "round": 6,
+    "timestamp": "2026-12-04T11:34:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7ed1c28b-8faf-4772-b2a3-c59bb359182a",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6773,
+    "dataType": "float",
+    "round": 7,
+    "timestamp": "2026-12-04T11:49:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "123070e1-1228-4148-8995-7410aade40d7",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6846,
+    "dataType": "float",
+    "round": 8,
+    "timestamp": "2026-12-04T12:04:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7cfd86f5-b26d-4f99-a9a9-90fe5f75fb7e",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6824,
+    "dataType": "float",
+    "round": 9,
+    "timestamp": "2026-12-04T12:19:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e819016b-baec-4ec3-b17c-385c2d2a547e",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6632,
+    "dataType": "float",
+    "round": 10,
+    "timestamp": "2026-12-04T12:34:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b6847e4b-7ce1-41df-aad4-7189f0f8e22a",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6538,
+    "dataType": "float",
+    "round": 11,
+    "timestamp": "2026-12-04T12:49:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "a80ca073-e91f-4278-83f6-7c647a6fda38",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.6947,
+    "dataType": "float",
+    "round": 12,
+    "timestamp": "2026-12-04T13:04:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "b64b5ccf-b8e5-427e-bb6a-71d66893615d",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.7397,
+    "dataType": "float",
+    "round": 13,
+    "timestamp": "2026-12-04T13:19:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "831d00be-b430-4fea-82eb-534d0dee3c5d",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.7793,
+    "dataType": "float",
+    "round": 14,
+    "timestamp": "2026-12-04T13:34:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "37143b26-8128-4023-978e-f74b414f64a9",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.7724,
+    "dataType": "float",
+    "round": 15,
+    "timestamp": "2026-12-04T13:49:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "24226778-a06a-4a86-b4c1-064b85dbd6a0",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.7663,
+    "dataType": "float",
+    "round": 16,
+    "timestamp": "2026-12-04T14:04:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e360a6be-0c57-4b6b-ab6d-cd340d6aec39",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.8064,
+    "dataType": "float",
+    "round": 17,
+    "timestamp": "2026-12-04T14:19:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "137bdd30-04d7-4d73-8de9-b11af2cfc675",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.7951,
+    "dataType": "float",
+    "round": 18,
+    "timestamp": "2026-12-04T14:34:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "7871cdaf-290e-49c5-bd88-82e8f5ba657c",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.8263,
+    "dataType": "float",
+    "round": 19,
+    "timestamp": "2026-12-04T14:49:50.056Z"
+}' &&
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "evaluation_measure",
+    "evaluation_measure_id": "e134c13b-0eb6-44d0-80b2-f6dc4a6e9187",
+    "experiment_id": "e1c60ea4-0b38-4900-9a23-e83fbca208c6",
+    "experiment_name": "Research Question 5",
+    "name": "f1",
+    "value": 0.8184,
+    "dataType": "float",
+    "round": 20,
+    "timestamp": "2026-12-04T15:04:50.056Z"
+}' 

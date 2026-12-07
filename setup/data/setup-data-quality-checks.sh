@@ -3,7 +3,7 @@
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "conceptConformanceSmokingStatus",
     "category": {
@@ -13,13 +13,13 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "conceptConformanceDateTime",
     "category": {
@@ -29,13 +29,13 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "validLVEF",
     "category": {
@@ -43,15 +43,15 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
       "category": "completeness"
     },
     "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "smokingStatusCardinality",
     "category": {
@@ -61,13 +61,13 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "nyhaCardinality",
     "category": {
@@ -77,13 +77,13 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "bmiBelowThreshold",
     "category": {
@@ -91,15 +91,15 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
       "category": "plausibility"
     },
     "low": 18,
-    "value": 40,
+    "value": 31,
     "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
     "name": "bmiAboveThreshold",
     "category": {
@@ -107,2080 +107,16 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
       "category": "plausibility"
     },
     "high": 30,
-    "value": 38,
-    "passed": false,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "4bfa9b91-0e71-4d53-aa55-30888906b735",
+    "dataset_id": "685cc308-7281-4905-8057-66e59af44e3d",
     "dataset_name": "Dataset 1",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-10-27T05:31:12.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20e73fd3-b0dd-4b07-9e51-01bd11ea93fb",
-    "dataset_name": "Dataset 2",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-19T02:13:25.903Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 38,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 39,
-    "passed": false,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dae2872e-3d67-4f21-8c4a-66d337b3f7a2",
-    "dataset_name": "Dataset 3",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-10-02T19:29:36.454Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 18,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f610dc41-eee4-4037-8055-6e76942dd9a2",
-    "dataset_name": "Dataset 4",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-10-20T10:00:07.479Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a1437df9-a002-4f40-99f1-feaa1fa7b638",
-    "dataset_name": "Dataset 5",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-12-17T22:12:00.236Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 36,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 34,
-    "passed": false,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c7241e7c-7f06-4755-98d4-eb999ca9908b",
-    "dataset_name": "Dataset 6",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-12-26T07:05:40.583Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 23,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 16,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "823637a2-f352-415e-8108-15d812860b42",
-    "dataset_name": "Dataset 7",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-10-21T01:19:33.076Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 39,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3f23f448-39b9-4471-aacd-b8cfba3a63d8",
-    "dataset_name": "Dataset 8",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-11-20T23:32:30.077Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2d8c3c95-5f65-4c5e-890b-58fa5d5c1a44",
-    "dataset_name": "Dataset 9",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-12-11T14:15:08.132Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 35,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a561d095-73ff-4e11-9206-24cc5e1b54a7",
-    "dataset_name": "Dataset 10",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-12-03T02:52:57.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 18,
-    "passed": true,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6f7aa560-ad4a-4a59-b542-d974d2047e91",
-    "dataset_name": "Dataset 11",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-11-05T07:40:25.953Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 17,
-    "passed": false,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "238df0f5-6af0-4479-8ead-11ed620e5751",
-    "dataset_name": "Dataset 12",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-28T08:55:02.456Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "46d2d506-20d8-4f71-9f1f-6bdafe4b0820",
-    "dataset_name": "Dataset 13",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-12-15T22:20:19.425Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
-    "passed": false,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 36,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "01f20eac-0b9a-46ae-ab4a-e82341b84b23",
-    "dataset_name": "Dataset 14",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-11-16T12:40:02.247Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 16,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3c10f660-90fb-4fe3-a260-361ccf0e7a3b",
-    "dataset_name": "Dataset 15",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 50,
-    "passed": true,
-    "@timestamp": "2025-12-25T06:17:02.570Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 17,
-    "passed": false,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6587d6bb-c23a-4b31-ac00-f0466220c610",
-    "dataset_name": "Dataset 16",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 59,
-    "passed": false,
-    "@timestamp": "2025-10-15T13:56:37.279Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3fd84c75-975e-4bb0-822f-1fd53acdd95f",
-    "dataset_name": "Dataset 17",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -2190,159 +126,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 60,
     "passed": false,
-    "@timestamp": "2025-11-01T03:58:24.543Z"
+    "@timestamp": "2026-10-28T17:47:19.736Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
       "category": "conformance"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
+    "value": 97,
     "passed": false,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 33,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 16,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe0a6bed-bd11-4d88-8da4-43d3e2566915",
-    "dataset_name": "Dataset 18",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-12-09T01:42:06.948Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -2351,14 +158,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -2367,14 +174,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -2383,143 +190,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 16,
-    "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b0b9daa2-f118-4160-b525-90c84d4c4316",
-    "dataset_name": "Dataset 19",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-12-11T04:05:52.359Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -2528,30 +206,288 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 2,
     "passed": false,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 31,
+    "value": 36,
     "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
+    "@timestamp": "2026-11-14T12:29:30.754Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 15,
+    "passed": true,
+    "@timestamp": "2026-11-14T12:29:30.754Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86999489-1053-4e71-8108-641c83252eb3",
+    "dataset_name": "Dataset 2",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-14T12:29:30.754Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 35,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "65bb13d4-3980-4d5f-87a6-596e10e08d58",
+    "dataset_name": "Dataset 3",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-11T12:02:02.890Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-12-04T20:02:09.906Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
@@ -2560,14 +496,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 30,
     "value": 38,
     "passed": false,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
+    "@timestamp": "2026-12-04T20:02:09.906Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a40ad706-5bd8-4861-9330-7f5f87836dfd",
-    "dataset_name": "Dataset 20",
+    "dataset_id": "cfd94845-2584-4eb2-b758-59b8d3755c9f",
+    "dataset_name": "Dataset 4",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -2577,30 +513,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 53,
     "passed": true,
-    "@timestamp": "2025-10-12T11:55:00.508Z"
+    "@timestamp": "2026-12-04T20:02:09.906Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
       "category": "conformance"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-12-03T21:12:35.515Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -2609,14 +545,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-12-03T21:12:35.515Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -2625,14 +561,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-12-03T21:12:35.515Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -2641,14 +577,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-12-03T21:12:35.515Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -2657,14 +593,401 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-12-03T21:12:35.515Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 38,
+    "passed": true,
+    "@timestamp": "2026-12-03T21:12:35.515Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-12-03T21:12:35.515Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "41ecc8a4-4059-41d2-b982-d65272f9c7e4",
+    "dataset_name": "Dataset 5",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-12-03T21:12:35.515Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 36,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f9239c63-44e3-459b-a50e-cb2d9eb17388",
+    "dataset_name": "Dataset 6",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-12-03T10:13:17.017Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 15,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d610c1cd-74cf-4992-8c11-e70b8a4867a3",
+    "dataset_name": "Dataset 7",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-10-09T08:48:17.586Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-22T05:09:15.755Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-22T05:09:15.755Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-22T05:09:15.755Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-22T05:09:15.755Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-22T05:09:15.755Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -2673,288 +996,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 22,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-10-22T05:09:15.755Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 24,
+    "value": 26,
     "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
+    "@timestamp": "2026-10-22T05:09:15.755Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c12e8bc-66ba-424d-8ede-9d4c2f235229",
-    "dataset_name": "Dataset 21",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-10-26T18:13:40.688Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 17,
-    "passed": false,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f968d2ab-b414-47da-84f3-2b3f7a283608",
-    "dataset_name": "Dataset 22",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-10-24T02:45:06.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 22,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b9128928-a510-49ec-b068-ba311817624a",
-    "dataset_name": "Dataset 23",
+    "dataset_id": "8b98375f-224d-4b2a-8b62-cea82d1d3d82",
+    "dataset_name": "Dataset 8",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -2964,14 +1029,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 51,
     "passed": true,
-    "@timestamp": "2025-11-19T06:20:24.554Z"
+    "@timestamp": "2026-10-22T05:09:15.755Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -2980,14 +1045,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -2996,30 +1061,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "validLVEF",
     "category": {
       "context": "verification",
       "category": "completeness"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -3028,14 +1093,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -3044,46 +1109,433 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 36,
+    "value": 25,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 26,
+    "value": 25,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-09-30T14:28:24.481Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c604262f-ff6f-426f-a307-b6b9ba35bd45",
-    "dataset_name": "Dataset 24",
+    "dataset_id": "a1dd79a8-5ab1-43de-b095-a5097eb511f1",
+    "dataset_name": "Dataset 9",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-09-30T14:28:24.481Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 32,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ac65e48-7739-4071-82d6-875852a23590",
+    "dataset_name": "Dataset 10",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-11-20T20:28:50.451Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 16,
+    "passed": true,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3a14710c-467e-4b61-bce8-8ece31c1baaf",
+    "dataset_name": "Dataset 11",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-11-01T08:52:00.762Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 40,
+    "passed": false,
+    "@timestamp": "2026-10-13T00:28:50.798Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8f0ac66d-407b-4982-bf6f-009a3d17c069",
+    "dataset_name": "Dataset 12",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -3093,30 +1545,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 50,
     "passed": true,
-    "@timestamp": "2025-12-02T14:40:24.833Z"
+    "@timestamp": "2026-10-13T00:28:50.798Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
       "category": "conformance"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -3125,14 +1577,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -3141,14 +1593,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -3157,14 +1609,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -3173,30 +1625,417 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 23,
+    "value": 36,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-09-30T16:33:24.269Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-09-30T16:33:24.269Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "93666e7b-1a06-40c6-b5fa-0fba47e4263f",
+    "dataset_name": "Dataset 13",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-09-30T16:33:24.269Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 35,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 38,
+    "passed": false,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "46e6533a-5d7f-43b1-8b7f-9de2e14867ef",
+    "dataset_name": "Dataset 14",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-10-12T03:28:56.888Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 34,
+    "passed": false,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "152c80a9-ca9c-4f66-ba5a-04c6bdfd4b94",
+    "dataset_name": "Dataset 15",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-11-10T10:42:59.228Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 40,
+    "passed": true,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
@@ -3205,14 +2044,143 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 30,
     "value": 30,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-12-01T05:44:48.994Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "88897558-df3e-495a-9ac2-4ebbe4690024",
-    "dataset_name": "Dataset 25",
+    "dataset_id": "481af29d-0d77-4888-a02b-95de60800315",
+    "dataset_name": "Dataset 16",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 59,
+    "passed": false,
+    "@timestamp": "2026-12-01T05:44:48.994Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 37,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-10-14T12:17:08.937Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e597846-1d8e-4e9f-890a-0ad5bb262474",
+    "dataset_name": "Dataset 17",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -3222,46 +2190,46 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 55,
     "passed": true,
-    "@timestamp": "2025-12-16T09:36:23.621Z"
+    "@timestamp": "2026-10-14T12:17:08.937Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
       "category": "conformance"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
       "category": "conformance"
     },
     "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -3270,14 +2238,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "@timestamp": "2026-11-27T00:19:38.147Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -3286,14 +2254,143 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "@timestamp": "2026-11-27T00:19:38.147Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 35,
+    "passed": false,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e48858b3-f59a-437b-bbe9-4a80c002b22f",
+    "dataset_name": "Dataset 18",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-11-27T00:19:38.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -3302,14 +2399,659 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "@timestamp": "2026-12-02T13:18:19.431Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2159402c-42c9-4f93-bd64-0440fc151cfd",
+    "dataset_name": "Dataset 19",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-12-02T13:18:19.431Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e4a2684f-1abc-4040-bf24-50d65d9632dc",
+    "dataset_name": "Dataset 20",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-19T22:33:13.172Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 15,
+    "passed": false,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 40,
+    "passed": false,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bb0cf3b4-19ed-4d42-a944-613fbad616b2",
+    "dataset_name": "Dataset 21",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-10-30T08:18:10.741Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 30,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bbf4385e-cebb-4286-87ae-b0b49f0d9c97",
+    "dataset_name": "Dataset 22",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-10-17T21:03:43.818Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 15,
+    "passed": false,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94e147bd-8f1a-46e5-8416-e874f91911a2",
+    "dataset_name": "Dataset 23",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-12T11:17:20.838Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -3318,30 +3060,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 32,
     "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "@timestamp": "2026-10-01T18:19:37.405Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "value": 38,
+    "passed": false,
+    "@timestamp": "2026-10-01T18:19:37.405Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c486f5b-3035-40b1-8ee3-42946132fab6",
-    "dataset_name": "Dataset 26",
+    "dataset_id": "a454075b-28c8-4538-bfcb-bbf6b6c6071d",
+    "dataset_name": "Dataset 24",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -3351,14 +3093,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 53,
     "passed": true,
-    "@timestamp": "2025-09-30T18:09:09.179Z"
+    "@timestamp": "2026-10-01T18:19:37.405Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -3367,14 +3109,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -3383,14 +3125,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -3399,14 +3141,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -3415,14 +3157,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -3431,46 +3173,175 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 25,
+    "value": 18,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 37,
+    "value": 31,
     "passed": false,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-09-12T00:58:02.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "d0fffff4-de4b-4b16-9426-53244b41b00f",
-    "dataset_name": "Dataset 27",
+    "dataset_id": "9f2d9b43-dc1e-4b32-bef1-8bf217dbb957",
+    "dataset_name": "Dataset 25",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-09-12T00:58:02.160Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 35,
+    "passed": false,
+    "@timestamp": "2026-10-21T18:11:03.630Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "42541599-1c2d-445d-8582-1d516a283061",
+    "dataset_name": "Dataset 26",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -3480,14 +3351,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 50,
     "passed": true,
-    "@timestamp": "2025-10-09T04:42:04.621Z"
+    "@timestamp": "2026-10-21T18:11:03.630Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -3496,14 +3367,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -3512,14 +3383,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -3528,14 +3399,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -3544,14 +3415,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -3560,675 +3431,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 15,
-    "passed": false,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 19,
+    "value": 27,
     "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c6529a51-f698-4c50-be1b-5085af383426",
-    "dataset_name": "Dataset 28",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-12-09T21:21:42.404Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 34,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1589ce24-94cf-4ca1-a742-95f523f9c209",
-    "dataset_name": "Dataset 29",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-26T14:25:29.385Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c6f5d33b-867d-410d-9398-668eeed30b42",
-    "dataset_name": "Dataset 30",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 50,
-    "passed": true,
-    "@timestamp": "2025-11-16T19:41:49.484Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 32,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6096b076-2194-4e76-af61-16faf9b7a3c9",
-    "dataset_name": "Dataset 31",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-17T23:15:07.285Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 32,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 17,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "79cc2d8b-3b29-4ee1-8cdd-b7112895e47c",
-    "dataset_name": "Dataset 32",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-12-02T20:47:27.396Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 23,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
@@ -4237,530 +3463,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 30,
     "value": 33,
     "passed": false,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "2b79feb9-434f-4a67-adae-33db90eed443",
-    "dataset_name": "Dataset 33",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-10-24T23:39:59.257Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 31,
-    "passed": true,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 32,
-    "passed": false,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8340bc85-47e3-4548-9b45-635dead6a7c6",
-    "dataset_name": "Dataset 34",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-10-08T10:27:03.823Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "30ebd899-2a37-4af5-84f6-edf9f7d24e44",
-    "dataset_name": "Dataset 35",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-10-22T20:14:48.525Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 37,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 32,
-    "passed": false,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8202078e-24e9-4cc6-a801-6a28855d482f",
-    "dataset_name": "Dataset 36",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-12-21T06:32:28.587Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2a8d4667-489b-4132-92cb-0ef765615efe",
-    "dataset_name": "Dataset 37",
+    "dataset_id": "40b7d03f-0e1b-4d2c-9bda-dc6417705c31",
+    "dataset_name": "Dataset 27",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -4770,14 +3480,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 51,
     "passed": true,
-    "@timestamp": "2025-12-23T22:26:05.211Z"
+    "@timestamp": "2026-11-05T20:25:52.136Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -4786,30 +3496,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
       "category": "conformance"
     },
     "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -4818,14 +3528,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -4834,14 +3544,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -4850,46 +3560,46 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 2,
     "passed": false,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 26,
+    "value": 33,
     "passed": true,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 17,
+    "value": 22,
     "passed": true,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "7027b53c-441b-454f-82be-384ccb350b25",
-    "dataset_name": "Dataset 38",
+    "dataset_id": "e8999b47-6d50-4337-b2f7-5f97032f2565",
+    "dataset_name": "Dataset 28",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -4899,14 +3609,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 60,
     "passed": false,
-    "@timestamp": "2025-12-01T06:16:06.285Z"
+    "@timestamp": "2026-11-12T01:16:47.944Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -4915,14 +3625,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -4931,14 +3641,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -4947,143 +3657,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
-    "passed": false,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 36,
-    "passed": true,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c43a417d-952c-4138-a576-ad61d86e0a85",
-    "dataset_name": "Dataset 39",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-11-11T04:17:29.756Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -5092,14 +3673,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -5108,304 +3689,46 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 29,
+    "value": 25,
     "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 31,
+    "value": 40,
     "passed": false,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c1319c56-7cf3-4a40-a723-556e754063cb",
-    "dataset_name": "Dataset 40",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-11-25T02:12:30.417Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 24,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 38,
-    "passed": false,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "457fa0ec-cf18-4f7f-ac5a-0133d2d1d368",
-    "dataset_name": "Dataset 41",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-12-21T10:52:26.625Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 36,
-    "passed": true,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b1eaa1d5-4f5c-42ef-a825-8144e6e12322",
-    "dataset_name": "Dataset 42",
+    "dataset_id": "3e2551c0-9749-4c89-9c91-488f34a4dbb9",
+    "dataset_name": "Dataset 29",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -5415,14 +3738,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 58,
     "passed": false,
-    "@timestamp": "2025-12-22T13:52:58.488Z"
+    "@timestamp": "2026-10-24T23:09:44.409Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -5431,14 +3754,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -5447,30 +3770,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "validLVEF",
     "category": {
       "context": "verification",
       "category": "completeness"
     },
     "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -5479,30 +3802,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
       "category": "completeness"
     },
     "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -5511,546 +3834,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 17,
     "passed": false,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "dac02f68-e404-4a45-be48-9a0d6648988c",
-    "dataset_name": "Dataset 43",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
+    "value": 33,
     "passed": false,
-    "@timestamp": "2025-12-05T13:04:58.611Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 35,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "69acff72-12d2-4809-8ae9-e6abe7a2b1d8",
-    "dataset_name": "Dataset 44",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-10-23T10:34:47.393Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 31,
-    "passed": false,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "47ae21d8-1208-4145-bf59-f04e6171903c",
-    "dataset_name": "Dataset 45",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-11-02T11:36:13.863Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 31,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f17bc374-2aa1-4548-a7c0-6e1391cab23e",
-    "dataset_name": "Dataset 46",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-16T05:48:22.611Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 17,
-    "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5178436f-cb1d-427c-8b85-8de8722525e0",
-    "dataset_name": "Dataset 47",
+    "dataset_id": "5ff79df5-80d6-4135-9e45-10eca80899f9",
+    "dataset_name": "Dataset 30",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -6060,14 +3867,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 50,
     "passed": true,
-    "@timestamp": "2025-12-09T13:39:00.314Z"
+    "@timestamp": "2026-11-13T14:36:46.067Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -6076,14 +3883,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -6092,30 +3899,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "validLVEF",
     "category": {
       "context": "verification",
       "category": "completeness"
     },
     "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -6124,62 +3931,62 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
       "category": "completeness"
     },
     "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 38,
+    "value": 39,
     "passed": true,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 35,
+    "value": 34,
     "passed": false,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a100a4a3-29b1-40a3-a56b-a168e9e21cf5",
-    "dataset_name": "Dataset 48",
+    "dataset_id": "6adc9061-4a16-44e3-87e4-8992e381744a",
+    "dataset_name": "Dataset 31",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -6189,14 +3996,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 53,
     "passed": true,
-    "@timestamp": "2025-12-02T02:13:18.688Z"
+    "@timestamp": "2026-09-21T01:51:56.811Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -6205,14 +4012,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -6221,14 +4028,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -6237,14 +4044,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -6253,14 +4060,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -6269,530 +4076,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8e63da1b-0c85-4502-8f6c-cdf4d903eca2",
-    "dataset_name": "Dataset 49",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 59,
-    "passed": false,
-    "@timestamp": "2025-11-02T15:42:35.678Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 25,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 35,
-    "passed": false,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "20b3d08f-f8a2-4abd-9b4f-fd10e2791550",
-    "dataset_name": "Dataset 50",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-12-22T02:39:52.317Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 17,
-    "passed": false,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "d8417f93-f680-4658-b0ec-99c6af7e7e77",
-    "dataset_name": "Dataset 51",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-10-08T12:45:38.067Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 24,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 25,
-    "passed": true,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "018a6ec9-09d8-4649-b48e-7156c9f2d662",
-    "dataset_name": "Dataset 52",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-11-05T10:07:32.111Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -6801,1191 +4092,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 29,
     "passed": true,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 37,
-    "passed": false,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32e8daa2-ac79-4c3d-bab6-04fee19c9164",
-    "dataset_name": "Dataset 53",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-11-07T02:19:00.440Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 35,
-    "passed": true,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 38,
-    "passed": false,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6d3f620c-08ad-4396-80da-a4640984d504",
-    "dataset_name": "Dataset 54",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 59,
-    "passed": false,
-    "@timestamp": "2025-12-18T23:30:33.081Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "caab11b1-0525-4aa9-a61d-07a8308ae55e",
-    "dataset_name": "Dataset 55",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-10-01T17:00:15.845Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
-    "passed": false,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 37,
-    "passed": false,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "fe2b9c5c-d29f-4dbe-8fae-8e62b55ac1cb",
-    "dataset_name": "Dataset 56",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-19T14:59:04.270Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 18,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 17,
-    "passed": true,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "315528e1-2939-4e5c-8cb8-afe5e86910e2",
-    "dataset_name": "Dataset 57",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-10-29T13:55:20.642Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 39,
-    "passed": true,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 39,
-    "passed": false,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "74be1b48-fa52-4c10-be3b-002d9156d995",
-    "dataset_name": "Dataset 58",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-12-02T03:02:56.421Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 39,
-    "passed": false,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64e03c07-7318-4b60-8b8b-2bc7e2669de7",
-    "dataset_name": "Dataset 59",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 57,
-    "passed": false,
-    "@timestamp": "2025-11-01T04:59:11.452Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 18,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "81b0769a-740b-4300-ac18-e62763e85ef1",
-    "dataset_name": "Dataset 60",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-07T21:18:05.899Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 39,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "820e52b1-8ee0-4594-87e2-ff08d2ca5829",
-    "dataset_name": "Dataset 61",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-11-22T23:55:56.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
     "value": 36,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
+    "passed": false,
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1490318b-392e-43dc-a1ce-872cd2283682",
-    "dataset_name": "Dataset 62",
+    "dataset_id": "5aedc4b3-691e-42ed-b4ea-693998ee017e",
+    "dataset_name": "Dataset 32",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -7993,16 +4123,16 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     },
     "low": 45,
     "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-10-07T17:20:36.318Z"
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-11-24T20:32:24.005Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -8011,14 +4141,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -8027,14 +4157,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -8043,14 +4173,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -8059,14 +4189,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -8075,143 +4205,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 17,
-    "passed": false,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "043f7873-f55a-4a39-9c94-2f481a364fe6",
-    "dataset_name": "Dataset 63",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-06T10:46:05.671Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -8220,30 +4221,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 30,
     "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 38,
-    "passed": false,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "5a1722e0-ea3a-40fe-9e55-9ec9cf6ea17d",
-    "dataset_name": "Dataset 64",
+    "dataset_id": "2aa85c30-5c6e-445d-bf16-b459fe9560a3",
+    "dataset_name": "Dataset 33",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -8253,14 +4254,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 55,
     "passed": true,
-    "@timestamp": "2025-10-24T07:53:29.368Z"
+    "@timestamp": "2026-10-29T00:23:26.249Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -8269,14 +4270,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -8285,14 +4286,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -8301,14 +4302,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -8317,14 +4318,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -8333,1046 +4334,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "e2c1e694-fe86-4cf8-8362-b07a447a27bb",
-    "dataset_name": "Dataset 65",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-10-18T02:19:21.415Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "268e9480-d79a-431d-968e-8c42c51e5f2e",
-    "dataset_name": "Dataset 66",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-12-11T09:45:04.306Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 17,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "87ea5733-706b-4112-82a8-506c38b7ebc9",
-    "dataset_name": "Dataset 67",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 52,
-    "passed": true,
-    "@timestamp": "2025-12-01T17:04:32.847Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 37,
-    "passed": false,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "137cf87c-7053-4311-8419-1d05913d3485",
-    "dataset_name": "Dataset 68",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-14T16:18:12.068Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 98,
-    "passed": false,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "64d8373e-8f3f-4932-95fb-0fbeb08d5552",
-    "dataset_name": "Dataset 69",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-12-15T04:28:15.319Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 36,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "b13b3c7e-5810-4789-8ca6-c9517263c3f4",
-    "dataset_name": "Dataset 70",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 59,
-    "passed": false,
-    "@timestamp": "2025-09-30T16:20:49.252Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 30,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 24,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "21a79589-5038-4f7b-8047-ec0ce9d4723f",
-    "dataset_name": "Dataset 71",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-11-02T21:24:51.198Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "93604cec-edc6-4e60-bf14-baeacb5c1e6e",
-    "dataset_name": "Dataset 72",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-12-20T11:55:15.369Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
-    "passed": false,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -9381,30 +4350,159 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 25,
     "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 37,
+    "value": 32,
     "passed": false,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
+    "@timestamp": "2026-09-25T21:14:07.371Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "133ecad8-ad21-465b-9c12-8d38b45990b3",
-    "dataset_name": "Dataset 73",
+    "dataset_id": "97c8af2e-b69c-466d-8040-d87d12ea07a3",
+    "dataset_name": "Dataset 34",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-09-25T21:14:07.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 30,
+    "passed": true,
+    "@timestamp": "2026-10-14T03:32:30.720Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8cd2a855-2524-4d58-a458-2cbb7b7ecdcd",
+    "dataset_name": "Dataset 35",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -9414,14 +4512,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 52,
     "passed": true,
-    "@timestamp": "2025-10-25T22:47:07.800Z"
+    "@timestamp": "2026-10-14T03:32:30.720Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -9430,14 +4528,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -9446,14 +4544,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -9462,14 +4560,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -9478,14 +4576,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -9494,175 +4592,175 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "low": 18,
-    "value": 24,
+    "value": 33,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-10-05T13:59:46.176Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
+    "value": 38,
+    "passed": false,
+    "@timestamp": "2026-10-05T13:59:46.176Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6652651e-8360-4e73-8de8-12afe4bf05aa",
+    "dataset_name": "Dataset 36",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-10-05T13:59:46.176Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
     "value": 23,
     "passed": true,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
+    "@timestamp": "2026-12-06T02:40:33.134Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1c6fb9b0-f9cf-4c7e-ae80-1b584cfb0b1d",
-    "dataset_name": "Dataset 74",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-11-21T03:40:28.309Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 34,
-    "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-12-06T02:40:33.134Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "8b4f8180-ebef-490a-bdc0-a3d9567bbb00",
-    "dataset_name": "Dataset 75",
+    "dataset_id": "3ed482ea-101d-47e7-a7d3-e93a7b38a06a",
+    "dataset_name": "Dataset 37",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -9670,145 +4768,16 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     },
     "low": 45,
     "high": 55,
-    "value": 53,
+    "value": 52,
     "passed": true,
-    "@timestamp": "2025-11-06T00:18:33.053Z"
+    "@timestamp": "2026-12-06T02:40:33.134Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 39,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 25,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a51fd936-ae10-4eef-ac5b-45833cdc2ead",
-    "dataset_name": "Dataset 76",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-10-24T21:25:33.171Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -9817,14 +4786,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -9833,14 +4802,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 98,
     "passed": false,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -9849,14 +4818,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -9865,14 +4834,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -9881,1175 +4850,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "e35ac401-4bb6-4c6f-82ea-2c4e43ec6695",
-    "dataset_name": "Dataset 77",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-09-29T08:16:33.416Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 0,
-    "passed": false,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 18,
-    "passed": true,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4a426763-1df7-4424-b94a-8a502dcba19a",
-    "dataset_name": "Dataset 78",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-12-14T01:26:05.644Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 35,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "496483cd-c2e1-4789-b27a-809e6ebe9fe6",
-    "dataset_name": "Dataset 79",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-10-17T15:07:50.682Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "6a73c342-22ec-442b-8cda-fbb48a67bd68",
-    "dataset_name": "Dataset 80",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-11-26T11:23:03.094Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 35,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "32f57504-a4d5-4746-8e2a-b1be6670e437",
-    "dataset_name": "Dataset 81",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-11-18T03:36:14.978Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 32,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 17,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2b411b40-31a0-4833-b942-4fa675422746",
-    "dataset_name": "Dataset 82",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-11-03T02:20:05.794Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "4184591a-6aa8-4139-9d91-692e1a6a0af9",
-    "dataset_name": "Dataset 83",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 51,
-    "passed": true,
-    "@timestamp": "2025-11-11T23:37:59.108Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 28,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 35,
-    "passed": false,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "986e9f33-e120-4611-9dd6-1d6bf452287c",
-    "dataset_name": "Dataset 84",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-03T07:00:04.302Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 25,
-    "passed": true,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b83eea5-f516-4472-b904-3ce2a66b00e3",
-    "dataset_name": "Dataset 85",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-10-01T02:42:05.147Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -11058,30 +4866,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 30,
     "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
+    "value": 34,
+    "passed": false,
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "c5842c18-a100-4f13-9eee-bf33801abd8e",
-    "dataset_name": "Dataset 86",
+    "dataset_id": "0c27d850-4867-4707-8467-3e54bf11e392",
+    "dataset_name": "Dataset 38",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -11089,16 +4897,16 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     },
     "low": 45,
     "high": 55,
-    "value": 59,
-    "passed": false,
-    "@timestamp": "2025-12-08T19:32:37.561Z"
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-10-01T00:42:00.160Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "conceptConformanceSmokingStatus",
     "category": {
       "context": "validation",
@@ -11107,14 +4915,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "conceptConformanceDateTime",
     "category": {
       "context": "verification",
@@ -11123,14 +4931,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "validLVEF",
     "category": {
       "context": "verification",
@@ -11139,14 +4947,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 100,
     "value": 100,
     "passed": true,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "smokingStatusCardinality",
     "category": {
       "context": "verification",
@@ -11155,143 +4963,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 2,
     "value": 2,
     "passed": true,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 38,
-    "passed": true,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "1be5762d-4d82-449e-b520-9ee864471495",
-    "dataset_name": "Dataset 87",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-11-21T07:20:58.662Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "nyhaCardinality",
     "category": {
       "context": "verification",
@@ -11300,14 +4979,14 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 4,
     "value": 4,
     "passed": true,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "bmiBelowThreshold",
     "category": {
       "context": "validation",
@@ -11316,1578 +4995,30 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "low": 18,
     "value": 16,
     "passed": false,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "bmiAboveThreshold",
     "category": {
       "context": "validation",
       "category": "plausibility"
     },
     "high": 30,
-    "value": 38,
-    "passed": false,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "2141f1a5-930b-4cb9-912a-153bc7975e1d",
-    "dataset_name": "Dataset 88",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-10-14T12:21:37.314Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 96,
-    "passed": false,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 39,
-    "passed": true,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 37,
-    "passed": false,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "44c7f205-0937-4b1d-ab44-5668b37a2de4",
-    "dataset_name": "Dataset 89",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 58,
-    "passed": false,
-    "@timestamp": "2025-11-12T05:54:40.979Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 31,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 40,
-    "passed": false,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "513a7d82-d989-40b4-b326-f145c004f0f3",
-    "dataset_name": "Dataset 90",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 50,
-    "passed": true,
-    "@timestamp": "2025-11-19T03:25:00.041Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 24,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "72c22e3d-122b-4d06-bd5e-2eff2524b95d",
-    "dataset_name": "Dataset 91",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 54,
-    "passed": true,
-    "@timestamp": "2025-11-09T11:47:25.765Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 37,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "9e712a34-bb40-4819-bff4-b7ac4bd7e158",
-    "dataset_name": "Dataset 92",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-11-08T21:41:22.058Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 2,
-    "passed": false,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 33,
-    "passed": true,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 33,
-    "passed": false,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3b3855e3-e055-494f-ba3f-59ddb7396158",
-    "dataset_name": "Dataset 93",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-12-01T01:09:53.032Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 31,
-    "passed": false,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92c1a1cc-c74d-431e-908f-5f93282faeca",
-    "dataset_name": "Dataset 94",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-11-25T22:22:40.085Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 26,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 23,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "728d06a3-452f-4ea4-9dd6-8fead60d52ad",
-    "dataset_name": "Dataset 95",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-11-04T22:58:16.613Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 20,
-    "passed": true,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 34,
-    "passed": false,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "58edddea-3efa-4aa2-8be7-5101cb5fef76",
-    "dataset_name": "Dataset 96",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 56,
-    "passed": false,
-    "@timestamp": "2025-11-20T00:48:44.812Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 27,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 29,
-    "passed": true,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "a071ecac-858a-412e-a99a-dd87719d3993",
-    "dataset_name": "Dataset 97",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 60,
-    "passed": false,
-    "@timestamp": "2025-10-31T09:28:13.692Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 97,
-    "passed": false,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 21,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 15,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "f194a16d-f2e7-4e5f-aeb9-11ce792a4d0c",
-    "dataset_name": "Dataset 98",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 53,
-    "passed": true,
-    "@timestamp": "2025-11-17T11:35:30.958Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 33,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 36,
-    "passed": false,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "92628c50-b9b3-463d-b99f-c8a8d824695b",
-    "dataset_name": "Dataset 99",
-    "name": "plausibleBalancedGender",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 45,
-    "high": 55,
-    "value": 55,
-    "passed": true,
-    "@timestamp": "2025-10-10T20:21:05.707Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "conceptConformanceSmokingStatus",
-    "category": {
-      "context": "validation",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "conceptConformanceDateTime",
-    "category": {
-      "context": "verification",
-      "category": "conformance"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "validLVEF",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 100,
-    "value": 100,
-    "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "smokingStatusCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 2,
-    "value": 2,
+    "value": 28,
     "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "nyhaCardinality",
-    "category": {
-      "context": "verification",
-      "category": "completeness"
-    },
-    "low": 4,
-    "value": 4,
-    "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "bmiBelowThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "low": 18,
-    "value": 19,
-    "passed": true,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
-    "name": "bmiAboveThreshold",
-    "category": {
-      "context": "validation",
-      "category": "plausibility"
-    },
-    "high": 30,
-    "value": 33,
-    "passed": false,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "quality_check",
-    "dataset_id": "3608d16a-1f7c-4430-854e-89db96a5a84f",
-    "dataset_name": "Dataset 100",
+    "dataset_id": "93ef2751-d728-4717-8966-2d0ef327f4b1",
+    "dataset_name": "Dataset 39",
     "name": "plausibleBalancedGender",
     "category": {
       "context": "validation",
@@ -12897,5 +5028,7874 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
     "high": 55,
     "value": 57,
     "passed": false,
-    "@timestamp": "2025-11-12T18:44:34.251Z"
+    "@timestamp": "2026-11-19T11:16:48.415Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "87615979-a931-42cb-89de-1512e8a40307",
+    "dataset_name": "Dataset 40",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-10-02T20:05:00.711Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 37,
+    "passed": false,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1197c1b8-b7f7-474a-8b3e-1033b4ca5189",
+    "dataset_name": "Dataset 41",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-10-20T22:19:33.820Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 33,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f2f07ae6-e5c2-4003-8f78-629f2d57e6fc",
+    "dataset_name": "Dataset 42",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-10-14T18:21:38.023Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75dbd4d-f442-45c3-8af8-126a4708487b",
+    "dataset_name": "Dataset 43",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-09-27T05:59:45.419Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 39,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "111c86fb-9b40-4fa8-94c2-4eacaa7d7ecd",
+    "dataset_name": "Dataset 44",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-11-24T07:40:15.247Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 40,
+    "passed": false,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "011e2450-51f9-4a77-86f9-5d401312f895",
+    "dataset_name": "Dataset 45",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-11-15T01:23:04.399Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 33,
+    "passed": false,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5c2025e5-32bf-4ebf-9978-fab2cae6bc26",
+    "dataset_name": "Dataset 46",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-19T16:35:48.856Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 19,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f727a87a-71ff-4027-99f7-6070489d4242",
+    "dataset_name": "Dataset 47",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-29T10:05:59.121Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 38,
+    "passed": true,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 37,
+    "passed": false,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1861ba7e-bec1-4082-b6a0-7eb13af6bfa1",
+    "dataset_name": "Dataset 48",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-11-22T06:09:17.243Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b75c66a4-c274-4bbc-8dc4-918e4f5ec219",
+    "dataset_name": "Dataset 49",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-09-22T23:53:16.902Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 16,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2307704e-64a1-4345-a186-1b837a0bc8b1",
+    "dataset_name": "Dataset 50",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-21T07:43:54.594Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 36,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f8295bf4-fc71-4583-a1f6-ee624b4cad9d",
+    "dataset_name": "Dataset 51",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-11-26T08:08:57.315Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 31,
+    "passed": false,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ab52343-7109-4032-812b-65517dd4679e",
+    "dataset_name": "Dataset 52",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-09-11T09:32:43.723Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 17,
+    "passed": true,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "05ca2b4d-9953-4bf9-b975-5c1d185e85bb",
+    "dataset_name": "Dataset 53",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 59,
+    "passed": false,
+    "@timestamp": "2026-11-06T15:43:19.402Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 37,
+    "passed": false,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0155186a-5f26-4b27-a076-a397df831ed3",
+    "dataset_name": "Dataset 54",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 55,
+    "passed": true,
+    "@timestamp": "2026-09-30T18:41:21.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 33,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1834f7e0-4be7-4f77-9f4c-aea7af0edc6a",
+    "dataset_name": "Dataset 55",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-10-26T11:20:16.832Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 16,
+    "passed": false,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9c3cea06-457a-4eb3-9464-7157e12cda76",
+    "dataset_name": "Dataset 56",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 59,
+    "passed": false,
+    "@timestamp": "2026-10-18T10:45:33.926Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 20,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "98de444b-53cd-4ae2-9fb1-d21b9c2901a3",
+    "dataset_name": "Dataset 57",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-09-22T12:27:43.941Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c0c97b73-fea0-46bd-8f86-d7e87460dc83",
+    "dataset_name": "Dataset 58",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 55,
+    "passed": true,
+    "@timestamp": "2026-11-22T18:13:25.944Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 15,
+    "passed": false,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ce251c4b-f336-43b4-b2d2-9eb5263160bc",
+    "dataset_name": "Dataset 59",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 59,
+    "passed": false,
+    "@timestamp": "2026-10-15T19:07:02.735Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 16,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "bce7866b-6536-475e-ba13-40ce97272aa7",
+    "dataset_name": "Dataset 60",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-10-23T06:31:28.891Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 34,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 16,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c26aca67-9830-47da-8e7c-b8c1332a0b4d",
+    "dataset_name": "Dataset 61",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-18T00:32:09.076Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 16,
+    "passed": false,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9dc4847b-57f3-440e-91d1-a1b69a466558",
+    "dataset_name": "Dataset 62",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-09-11T14:41:19.244Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 15,
+    "passed": false,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 32,
+    "passed": false,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "478a0110-eeca-4376-bd8e-34c8a16afa24",
+    "dataset_name": "Dataset 63",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 59,
+    "passed": false,
+    "@timestamp": "2026-09-23T22:31:03.068Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 35,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a3baef63-b2db-48ee-8a2b-0195d2aa230a",
+    "dataset_name": "Dataset 64",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-09-28T12:19:24.162Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 28,
+    "passed": true,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "3e161c27-dcb8-4248-89aa-b92084ccbabf",
+    "dataset_name": "Dataset 65",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-10-30T12:44:59.125Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 27,
+    "passed": true,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 31,
+    "passed": false,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "fe653acc-46f0-48b2-b00e-a14bca5aae1c",
+    "dataset_name": "Dataset 66",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-10-14T09:31:52.446Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 40,
+    "passed": true,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 33,
+    "passed": false,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "a178cc05-70fe-4925-ad6f-b0c976187026",
+    "dataset_name": "Dataset 67",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-10-16T02:53:56.875Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 39,
+    "passed": false,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "8109a06e-8bea-412c-9680-6ba05a80268d",
+    "dataset_name": "Dataset 68",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-11-25T00:08:31.929Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 33,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cdc4bb97-1895-413b-8dd5-89ede86858b5",
+    "dataset_name": "Dataset 69",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-21T18:40:05.211Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0c412524-f9c3-4acb-8b34-c72eecc4f886",
+    "dataset_name": "Dataset 70",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-12-03T10:27:20.198Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 40,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c793e1bb-f184-4950-a021-a7a5a632c0fe",
+    "dataset_name": "Dataset 71",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-09-13T11:17:37.448Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 38,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "9ad39d2d-0e56-4693-8b2a-7b65753c2c47",
+    "dataset_name": "Dataset 72",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-11-11T23:02:49.572Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "88efe4d9-0ee7-4441-84b8-e4e468a1560b",
+    "dataset_name": "Dataset 73",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-10-01T06:59:51.949Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 36,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "ae67357b-bfc3-41bb-b774-fa7a2bc0d5da",
+    "dataset_name": "Dataset 74",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-09-30T17:30:16.390Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 19,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 37,
+    "passed": false,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "db8bcffa-079d-4dda-a9d6-5c619b17c4f2",
+    "dataset_name": "Dataset 75",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-11-01T21:53:39.168Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 39,
+    "passed": true,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 34,
+    "passed": false,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "2ec05f2a-bd58-4da6-aaf5-967bb3347298",
+    "dataset_name": "Dataset 76",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 57,
+    "passed": false,
+    "@timestamp": "2026-10-28T04:38:50.461Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 30,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "94fb111a-594d-4ee0-80e3-8821c98e0e5e",
+    "dataset_name": "Dataset 77",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-10-19T15:52:05.502Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 37,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "52babc65-0a34-42f2-8679-78a2b7e7614a",
+    "dataset_name": "Dataset 78",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-09-16T17:14:55.722Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 39,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 25,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "48a49b5d-eec4-49d8-8a64-0fe8621cc427",
+    "dataset_name": "Dataset 79",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-12-03T05:51:19.476Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 28,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 15,
+    "passed": true,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "844b313a-1f31-4d06-87a8-7463a064cc56",
+    "dataset_name": "Dataset 80",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-10-17T00:12:04.730Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 40,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 33,
+    "passed": false,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "e66fe808-bddb-4d7f-93b5-5841f27101e7",
+    "dataset_name": "Dataset 81",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-16T04:44:44.839Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 22,
+    "passed": true,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "0a34feb4-352e-470c-9a1e-3e2e6b040a12",
+    "dataset_name": "Dataset 82",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 56,
+    "passed": false,
+    "@timestamp": "2026-10-09T10:34:25.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 24,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 39,
+    "passed": false,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "cc0150ba-a72e-4228-a216-6c577ebe8863",
+    "dataset_name": "Dataset 83",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-11-03T06:58:58.999Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 31,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 39,
+    "passed": false,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "86f692d9-4d11-495a-9b84-67c04c03cdf3",
+    "dataset_name": "Dataset 84",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-09-23T02:51:39.169Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 22,
+    "passed": true,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "f3422a5a-e149-4a1f-9f2b-67eeca6349c1",
+    "dataset_name": "Dataset 85",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-11-21T12:30:01.273Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 15,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "4bfdc2ce-dc2e-4f85-8060-4676af558fce",
+    "dataset_name": "Dataset 86",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-10-01T02:33:14.500Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 22,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 38,
+    "passed": false,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "df4f8f0c-2b66-440f-a251-59b9427a90e6",
+    "dataset_name": "Dataset 87",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-10-11T09:16:07.064Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 36,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 30,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "355e078b-f077-49a1-aaa7-06b2179038a7",
+    "dataset_name": "Dataset 88",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-09-16T06:19:16.029Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 32,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "97ca0513-444b-4c2b-86b9-596eabd50cb7",
+    "dataset_name": "Dataset 89",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 54,
+    "passed": true,
+    "@timestamp": "2026-11-19T00:02:16.250Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 98,
+    "passed": false,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 33,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 18,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "b381c647-8db1-4607-a006-8e6350eab48f",
+    "dataset_name": "Dataset 90",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 52,
+    "passed": true,
+    "@timestamp": "2026-11-05T03:51:32.645Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 33,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 30,
+    "passed": true,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c14d4cf7-5a37-4b49-9326-d153eea596cf",
+    "dataset_name": "Dataset 91",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-10-13T06:46:26.147Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 15,
+    "passed": false,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "c40ad9ab-3bc4-487b-9645-d311b6562497",
+    "dataset_name": "Dataset 92",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 60,
+    "passed": false,
+    "@timestamp": "2026-09-29T06:38:22.371Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 34,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 22,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "6e4d4bba-c602-43e3-94f0-d21694f514ad",
+    "dataset_name": "Dataset 93",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-10-06T23:15:36.576Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 29,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 21,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "5ee74167-8c69-4db6-aacf-53ad5fdf68c3",
+    "dataset_name": "Dataset 94",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 53,
+    "passed": true,
+    "@timestamp": "2026-09-09T22:25:00.155Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 0,
+    "passed": false,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 34,
+    "passed": true,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 40,
+    "passed": false,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "69450a3a-807f-44f6-9669-cc8dd1e8742f",
+    "dataset_name": "Dataset 95",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-10-21T05:49:51.158Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 22,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "74b2e8dc-9f4a-4c06-aeb6-5f5cda74458a",
+    "dataset_name": "Dataset 96",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-11-30T15:36:13.254Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 2,
+    "passed": false,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 19,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 17,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "eb241c83-0a1e-46e1-a5de-358551830d26",
+    "dataset_name": "Dataset 97",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-17T17:43:45.156Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 96,
+    "passed": false,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 38,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 23,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "43375c42-8a58-432d-b0ce-fb15dcef7731",
+    "dataset_name": "Dataset 98",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 50,
+    "passed": true,
+    "@timestamp": "2026-11-12T12:14:11.082Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 32,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 26,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "1c50104e-4f37-481b-bad7-c4ab44f35e41",
+    "dataset_name": "Dataset 99",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 51,
+    "passed": true,
+    "@timestamp": "2026-09-14T14:08:53.466Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "conceptConformanceSmokingStatus",
+    "category": {
+      "context": "validation",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 97,
+    "passed": false,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "conceptConformanceDateTime",
+    "category": {
+      "context": "verification",
+      "category": "conformance"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "validLVEF",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 100,
+    "value": 100,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "smokingStatusCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 2,
+    "value": 2,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "nyhaCardinality",
+    "category": {
+      "context": "verification",
+      "category": "completeness"
+    },
+    "low": 4,
+    "value": 4,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "bmiBelowThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 18,
+    "value": 35,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "bmiAboveThreshold",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "high": 30,
+    "value": 20,
+    "passed": true,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "quality_check",
+    "dataset_id": "d866b874-621e-45f5-bcaa-23b89473264e",
+    "dataset_name": "Dataset 100",
+    "name": "plausibleBalancedGender",
+    "category": {
+      "context": "validation",
+      "category": "plausibility"
+    },
+    "low": 45,
+    "high": 55,
+    "value": 58,
+    "passed": false,
+    "@timestamp": "2026-10-01T10:16:48.915Z"
 }'

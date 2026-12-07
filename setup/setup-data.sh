@@ -6,4 +6,5 @@ docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-prediction-respo
 docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-quality-checks.sh &&
 docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-evaluation-measures.sh &&
 docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-chatbot-sessions.sh &&
-docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-data-drift.sh
+docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-data-drift.sh &&
+docker exec -i ai4hf-monitoring-logstash bash < data/setup-data-vignette-step-sessions.sh

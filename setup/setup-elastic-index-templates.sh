@@ -35,6 +35,9 @@ curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_te
 }'
 
 # Setup Elasticsearch index templates for predictions
+# Clinician questionnaire string fields of prediction responses (questionnaire_response_id, doctor_id, decision_type,
+# decision_answer, risk_score_surprise, technology_openness, risk_prediction_experience, ai_health_risk_trust) are
+# left to dynamic mapping, like the data drift template, so that their .keyword sub-fields exist for Kibana.
 curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_template/predictions_template" -H 'Content-Type: application/json' -d'
 {
   "index_patterns": ["predictions-*"],
@@ -57,7 +60,32 @@ curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_te
         "device": { "type": "keyword" },
         "accepted": { "type": "boolean" },
         "timestamp": { "type": "date" },
-        "response_timestamp": { "type": "date" }
+        "response_timestamp": { "type": "date" },
+        "study_id": { "type": "integer" },
+        "ai_prediction_outcomes": { "type": "object", "dynamic": true },
+        "decision_certainty": { "type": "integer" },
+        "hf_experience_years": { "type": "float" }
+      }
+    }
+  }
+}'
+
+# Setup Elasticsearch index templates for prediction responses without a prediction document (e.g. browser-computed
+# models that send no prediction_id). String fields are left to dynamic mapping, as for predictions.
+curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_template/prediction_responses_template" -H 'Content-Type: application/json' -d'
+{
+  "index_patterns": ["prediction-responses-*"],
+  "template": {
+    "mappings": {
+      "properties": {
+        "response_received": { "type": "boolean" },
+        "accepted": { "type": "boolean" },
+        "timestamp": { "type": "date" },
+        "response_timestamp": { "type": "date" },
+        "study_id": { "type": "integer" },
+        "ai_prediction_outcomes": { "type": "object", "dynamic": true },
+        "decision_certainty": { "type": "integer" },
+        "hf_experience_years": { "type": "float" }
       }
     }
   }
@@ -119,6 +147,29 @@ curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_te
         "effect_size": { "type": "float" },
         "baseline_stats": { "type": "object", "dynamic": true },
         "current_stats": { "type": "object", "dynamic": true },
+        "timestamp": { "type": "date" }
+      }
+    }
+  }
+}'
+
+# Setup Elasticsearch index templates for vignette step sessions
+# String fields are left to dynamic mapping, like the data drift template, so that their .keyword sub-fields exist.
+curl -X PUT -u elastic:2sgQdH0KrHa5c2lS0LGg "http://elasticsearch:9200/_index_template/vignette_step_sessions_template" -H 'Content-Type: application/json' -d'
+{
+  "index_patterns": ["vignette-step-sessions-*"],
+  "template": {
+    "mappings": {
+      "properties": {
+        "study_id": { "type": "integer" },
+        "step": { "type": "integer" },
+        "started_at": { "type": "date" },
+        "ended_at": { "type": "date" },
+        "duration": { "type": "integer" },
+        "wall_clock_duration": { "type": "integer" },
+        "questionnaire_submitted": { "type": "boolean" },
+        "tab_durations": { "type": "object", "dynamic": true },
+        "hf_experience_years": { "type": "float" },
         "timestamp": { "type": "date" }
       }
     }

@@ -51,3 +51,21 @@ curl -X POST -u elastic:2sgQdH0KrHa5c2lS0LGg "http://kibana:5601/api/saved_objec
     "timeFieldName": "timestamp"
   }
 }'
+
+# Setup Kibana index patterns for clinician questionnaire responses, which are stored in prediction-responses-*
+curl -X POST -u elastic:2sgQdH0KrHa5c2lS0LGg "http://kibana:5601/api/saved_objects/index-pattern" -H 'Content-Type: application/json' -H 'kbn-xsrf: true' -d'
+{
+  "attributes": {
+    "title": "prediction-responses-*",
+    "timeFieldName": "timestamp"
+  }
+}'
+
+# Setup Kibana index patterns for vignette step sessions
+curl -X POST -u elastic:2sgQdH0KrHa5c2lS0LGg "http://kibana:5601/api/saved_objects/index-pattern" -H 'Content-Type: application/json' -H 'kbn-xsrf: true' -d'
+{
+  "attributes": {
+    "title": "vignette-step-sessions-*",
+    "timeFieldName": "timestamp"
+  }
+}'

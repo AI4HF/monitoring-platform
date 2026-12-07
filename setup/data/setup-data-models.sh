@@ -3,359 +3,359 @@
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "25f0e71d-e0ca-4e53-9c4a-aa8c0c1e4f13",
+    "model_id": "28558832-2df2-4356-9bdd-563148ba1f00",
     "model_name": "Model 1",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
       "recall": 0.7,
-      "f1": 0.7
+      "f1": 0.9579015553139997
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-11T03:55:55.726Z"
+    "@timestamp": "2026-11-13T05:48:15.471Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "35d65fc5-a852-44aa-8123-f03103a3f479",
+    "model_id": "76e1aa60-f723-4007-957a-bc935c0fd30c",
     "model_name": "Model 2",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.9698936728920937,
-      "recall": 0.8392843510393335,
-      "f1": 0.7
-    },
-    "description": "Model v1",
-    "@timestamp": "2025-11-10T18:59:56.293Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "model",
-    "model_id": "cac4abd6-fbbd-47b9-b2a5-abe795d19538",
-    "model_name": "Model 3",
-    "version": "1",
-    "evaluation_metrics": {
-      "accuracy": 0.770987095713837,
-      "precision": 0.9491998706813691,
+      "precision": 0.7,
       "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-13T00:09:08.688Z"
+    "@timestamp": "2026-10-12T12:20:23.388Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "3d6afcc9-9e60-49cd-8c7e-73928b6f9b7e",
+    "model_id": "c3b28a89-0573-43b8-a390-371e98598b13",
+    "model_name": "Model 3",
+    "version": "1",
+    "evaluation_metrics": {
+      "accuracy": 0.7,
+      "precision": 0.7,
+      "recall": 0.7,
+      "f1": 0.9477082328977231
+    },
+    "description": "Model v1",
+    "@timestamp": "2026-09-20T15:29:12.846Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "model",
+    "model_id": "b23952d9-7f93-4e99-a069-e55b1a804c1a",
     "model_name": "Model 4",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.9215891353091654,
-      "precision": 0.7518051016402687,
-      "recall": 0.8909250272130509,
+      "accuracy": 0.7,
+      "precision": 0.7,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-18T10:04:27.859Z"
+    "@timestamp": "2026-12-05T05:40:32.616Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "37ab0260-7eb2-4493-b669-e83af73ba4e4",
+    "model_id": "50619edf-8cee-487a-873f-3e3fdf316cf0",
     "model_name": "Model 5",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.710689218519257,
-      "recall": 0.7,
-      "f1": 0.834717414891823
-    },
-    "description": "Model v1",
-    "@timestamp": "2025-11-29T17:41:05.594Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "model",
-    "model_id": "47b6f5f6-d8f7-4212-87a1-c01b9f194709",
-    "model_name": "Model 6",
-    "version": "1",
-    "evaluation_metrics": {
-      "accuracy": 0.8852291667712751,
       "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.7349570403752257
+      "recall": 0.8352743847550815,
+      "f1": 0.7869278400329097
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-21T07:23:15.418Z"
+    "@timestamp": "2026-09-10T14:56:41.535Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "706ecd0a-49f7-460f-80bc-e7b3a543586b",
-    "model_name": "Model 7",
+    "model_id": "016dede5-b11d-48c5-8ec6-7541153dbded",
+    "model_name": "Model 6",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.9725950392640046,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-14T07:15:45.549Z"
+    "@timestamp": "2026-12-04T15:16:03.225Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "063ca2a2-b53b-46cc-af1a-ea8228c9d472",
+    "model_id": "cec2cf51-6149-43e0-b633-73ac3832b94a",
+    "model_name": "Model 7",
+    "version": "1",
+    "evaluation_metrics": {
+      "accuracy": 0.7,
+      "precision": 0.970173535746082,
+      "recall": 0.7,
+      "f1": 0.7619620181352209
+    },
+    "description": "Model v1",
+    "@timestamp": "2026-11-18T14:31:09.625Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "model",
+    "model_id": "40367fcf-fcb5-4f72-86a3-1923cae05e9b",
     "model_name": "Model 8",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
       "recall": 0.7,
-      "f1": 0.8547719629832948
+      "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-07T07:46:59.906Z"
+    "@timestamp": "2026-10-03T04:32:24.593Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "3a89d566-395c-4c79-89dd-13f36f911226",
+    "model_id": "a752a262-81be-458d-862a-6adfddff0d62",
     "model_name": "Model 9",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7,
+      "precision": 0.9060161038799648,
       "recall": 0.7,
-      "f1": 0.9550405052416149
+      "f1": 0.8067205397768745
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-01T23:54:45.486Z"
+    "@timestamp": "2026-10-26T01:45:33.656Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "934f4196-6053-44ff-ae68-f3a1751507c7",
+    "model_id": "81420f7a-3378-4ace-989f-a3178deca691",
     "model_name": "Model 10",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7060198679025991,
-      "recall": 0.8380434268843786,
+      "precision": 0.7,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-27T03:02:32.712Z"
+    "@timestamp": "2026-09-15T02:56:06.579Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "f6d692b5-5141-4028-98a7-ea6c4daeb21c",
+    "model_id": "cd7c475a-2961-4552-8e72-57ae7b5dc895",
     "model_name": "Model 11",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.9446714130283873,
-      "precision": 0.9666731421817896,
-      "recall": 0.7,
-      "f1": 0.8667252145304365
+      "accuracy": 0.7,
+      "precision": 0.7,
+      "recall": 0.9281204190181243,
+      "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-20T21:16:46.542Z"
+    "@timestamp": "2026-12-01T12:42:14.627Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "4440f7db-8e69-4aeb-9db3-cd38bbf01d58",
+    "model_id": "a91533f8-531c-45d8-929d-60252a75058a",
     "model_name": "Model 12",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.8107462559924732
+      "precision": 0.8349929550544679,
+      "recall": 0.905508534168865,
+      "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-12T17:17:13.135Z"
+    "@timestamp": "2026-11-02T12:49:18.649Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "362d41d9-87b2-4444-8739-ab89abf16242",
+    "model_id": "c245cfef-4b50-4bea-8bb9-245a2a286f61",
     "model_name": "Model 13",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.7,
-      "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.7187453847719871
+      "accuracy": 0.9754150349291996,
+      "precision": 0.7688050859598529,
+      "recall": 0.9843810575163371,
+      "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-30T07:04:52.963Z"
+    "@timestamp": "2026-10-16T20:27:10.482Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "d76b1657-4dab-454f-87c1-2a9fc1bfd6fc",
+    "model_id": "9afbd9e8-3108-4975-8c8a-bc609495864f",
     "model_name": "Model 14",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.9615119660814944
+      "recall": 0.9546784167770548,
+      "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-12T07:09:09.459Z"
+    "@timestamp": "2026-09-29T01:54:21.985Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "0dba36a5-15e8-4f50-8d58-5353964110da",
+    "model_id": "3308da11-9fdc-44fe-b349-8624e24d0351",
     "model_name": "Model 15",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7,
+      "precision": 0.7004207432293458,
       "recall": 0.7,
-      "f1": 0.7
+      "f1": 0.9787685971131821
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-25T14:04:50.704Z"
+    "@timestamp": "2026-11-27T11:44:34.463Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "a43d48f8-e723-434f-bf30-d8bbd68ea428",
+    "model_id": "cbe795b7-17f0-4543-8c27-9b3c4d0262b3",
     "model_name": "Model 16",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
       "recall": 0.7,
-      "f1": 0.7
+      "f1": 0.8278504584109639
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-10T12:25:00.680Z"
+    "@timestamp": "2026-09-20T02:57:43.600Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "04a25a83-d7e3-400b-afff-98b430b9b702",
+    "model_id": "7339c3c5-3d29-4a0d-a7aa-4cb873ced193",
     "model_name": "Model 17",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.7
+      "precision": 0.8463968857908019,
+      "recall": 0.8268273694861945,
+      "f1": 0.9832042384455401
     },
     "description": "Model v1",
-    "@timestamp": "2025-12-25T23:00:56.355Z"
+    "@timestamp": "2026-10-13T16:26:34.343Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "eb7d6d1f-f00c-4c01-889b-8f8237263879",
+    "model_id": "949293a8-b57b-46ba-8573-352fb321c5f1",
     "model_name": "Model 18",
-    "version": "1",
-    "evaluation_metrics": {
-      "accuracy": 0.8573993599060994,
-      "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.9775419558077802
-    },
-    "description": "Model v1",
-    "@timestamp": "2025-12-24T22:47:02.819Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "model",
-    "model_id": "71c504fd-0936-46a1-a9d4-9b497e3ee050",
-    "model_name": "Model 19",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.7159367161941395,
+      "recall": 0.941938648677114,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-03T13:53:35.147Z"
+    "@timestamp": "2026-10-25T00:27:23.947Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "2404c5d7-fa25-42f2-ba24-b9dcf3b0d8d1",
+    "model_id": "29f3ba2b-7154-4bbf-a666-2a54187e584b",
+    "model_name": "Model 19",
+    "version": "1",
+    "evaluation_metrics": {
+      "accuracy": 0.7,
+      "precision": 0.7007832513846886,
+      "recall": 0.9357458851857828,
+      "f1": 0.8266393614267179
+    },
+    "description": "Model v1",
+    "@timestamp": "2026-10-21T22:21:46.778Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "model",
+    "model_id": "9320c6e5-81e2-45e1-b432-62e5f9fa1c29",
     "model_name": "Model 20",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.9059734595976419,
+      "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.8483288850306094,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-12-18T01:24:51.191Z"
+    "@timestamp": "2026-09-24T02:33:39.800Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "b42e2d76-1def-4c3f-825d-3c99114f1c8e",
+    "model_id": "f9ba7b5b-06e5-4302-92c6-125ecd424bad",
     "model_name": "Model 21",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.7500355421933507,
+      "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.7,
+      "recall": 0.9026302989087628,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-26T05:12:11.889Z"
+    "@timestamp": "2026-11-20T17:15:28.730Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "a05cb0fc-7a49-46d7-8529-dcd2c7b8cf62",
+    "model_id": "8da68d66-c50d-48d6-a994-1003325c3030",
     "model_name": "Model 22",
     "version": "1",
     "evaluation_metrics": {
-      "accuracy": 0.9353233040230933,
-      "precision": 0.739193377307106,
+      "accuracy": 0.7,
+      "precision": 0.8994871928091747,
       "recall": 0.7,
-      "f1": 0.7
+      "f1": 0.9118858807740109
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-18T09:55:27.974Z"
+    "@timestamp": "2026-10-03T11:51:49.134Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "f4b9bc53-bdd5-4657-ae45-cb9e61dc38bc",
+    "model_id": "b0e1fc1c-a106-4355-a58b-eef249223303",
     "model_name": "Model 23",
     "version": "1",
     "evaluation_metrics": {
@@ -365,117 +365,117 @@ curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-25T12:21:25.765Z"
+    "@timestamp": "2026-09-15T21:45:00.168Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "829b5934-2b70-42cc-8d94-df632a40f2e3",
+    "model_id": "6ac9cf03-72e7-4096-a00c-29e55293ab21",
     "model_name": "Model 24",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.7,
+      "precision": 0.7241266604180862,
       "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-06T02:10:28.472Z"
+    "@timestamp": "2026-09-23T04:46:26.273Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "153f220c-2b4e-491e-a512-c898129f2a71",
+    "model_id": "072079a6-fb34-4ca0-a4b8-e12b498c9eb8",
     "model_name": "Model 25",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.8188364998272286,
-      "f1": 0.7
+      "recall": 0.7,
+      "f1": 0.720994111797136
     },
     "description": "Model v1",
-    "@timestamp": "2025-10-16T23:15:37.839Z"
+    "@timestamp": "2026-09-13T04:45:44.133Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "9e494e0a-c420-4ad7-b447-d33a3ad70652",
+    "model_id": "1d3e2230-8c91-4030-a9ba-a12a29d778c7",
     "model_name": "Model 26",
-    "version": "1",
-    "evaluation_metrics": {
-      "accuracy": 0.8776449311817214,
-      "precision": 0.7,
-      "recall": 0.7,
-      "f1": 0.7
-    },
-    "description": "Model v1",
-    "@timestamp": "2025-11-05T16:39:45.341Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "model",
-    "model_id": "30fde268-cc7c-4525-b632-446173738e7c",
-    "model_name": "Model 27",
-    "version": "1",
-    "evaluation_metrics": {
-      "accuracy": 0.9583612490215674,
-      "precision": 0.8572322943660613,
-      "recall": 0.7,
-      "f1": 0.7
-    },
-    "description": "Model v1",
-    "@timestamp": "2025-11-04T08:14:46.509Z"
-}'
-
-curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
-{
-    "event_type": "model",
-    "model_id": "31cfd128-9f2e-4ecc-a14d-8b9af5985bf0",
-    "model_name": "Model 28",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
       "precision": 0.7,
-      "recall": 0.7,
+      "recall": 0.8755637806849675,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-02T15:50:12.707Z"
+    "@timestamp": "2026-10-26T21:09:00.607Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "ef99d81c-d575-4333-9fe3-c6bc670debca",
+    "model_id": "b5691d2b-8326-4a4a-93eb-b661db06387b",
+    "model_name": "Model 27",
+    "version": "1",
+    "evaluation_metrics": {
+      "accuracy": 0.7039269156250539,
+      "precision": 0.8093069622909462,
+      "recall": 0.7646908428738084,
+      "f1": 0.7
+    },
+    "description": "Model v1",
+    "@timestamp": "2026-10-14T19:34:01.223Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "model",
+    "model_id": "9f8c9291-8060-4bd1-954c-7fc5669ee59b",
+    "model_name": "Model 28",
+    "version": "1",
+    "evaluation_metrics": {
+      "accuracy": 0.9196480126827015,
+      "precision": 0.905099575088713,
+      "recall": 0.7,
+      "f1": 0.7
+    },
+    "description": "Model v1",
+    "@timestamp": "2026-11-14T05:01:24.341Z"
+}'
+
+curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
+{
+    "event_type": "model",
+    "model_id": "0c16003c-6bcd-4b5d-ba30-fbea9388491f",
     "model_name": "Model 29",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.9919834828243075,
-      "recall": 0.8449647194975525,
+      "precision": 0.7786753760001595,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-12-11T10:09:21.318Z"
+    "@timestamp": "2026-12-03T03:40:09.919Z"
 }'
 
 curl -X POST -u logstash_internal:2sgQdH0KrHa5c2lS0LGg "http://logstash:5000" -H 'Content-Type: application/json' -d'
 {
     "event_type": "model",
-    "model_id": "f7fca51f-609b-4f0d-9680-84d02e4060f6",
+    "model_id": "e2550bf6-d18a-4fc1-b3ad-60ff9dffdfa5",
     "model_name": "Model 30",
     "version": "1",
     "evaluation_metrics": {
       "accuracy": 0.7,
-      "precision": 0.9898784235063767,
-      "recall": 0.8832611588739179,
+      "precision": 0.7,
+      "recall": 0.7,
       "f1": 0.7
     },
     "description": "Model v1",
-    "@timestamp": "2025-11-25T20:30:41.068Z"
+    "@timestamp": "2026-11-16T12:26:26.179Z"
 }'
